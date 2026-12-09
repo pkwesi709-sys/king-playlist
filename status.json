@@ -1,13 +1,23 @@
 {
-  "generated_at": 1796796722,
-  "generated_at_gmt": "2026-12-09 06:12 GMT",
+  "generated_at": 1796800660,
+  "generated_at_gmt": "2026-12-09 07:17 GMT",
   "live": [
     {
       "id": 343,
       "name": "USA Network",
-      "expires_at": 1796797180
+      "expires_at": 1796813628
+    },
+    {
+      "id": 370,
+      "name": "Astro Cricket",
+      "expires_at": 1796813900
+    },
+    {
+      "id": 39,
+      "name": "Fox Sports 1 USA",
+      "expires_at": 1796814112
     }
   ],
-  "epg_programmes": 0,
+  "epg_programmes": 3,
   "epg_url": "https://pkwesi709-sys.github.io/king-playlist/epg.xml"
 }
