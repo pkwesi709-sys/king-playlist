@@ -6,3 +6,5 @@ https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?to
 https://api.cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641062/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDYyOjE3OTY4MTM5MDA0ODI6YXBpLmNkbmxpdmV0di50djo3ZGM4MzQ2MjY5ODkzYWU3LjkzNWY5OWM5NjJjOTYwMzA0NjJiMWQ0YmU0NTY4NmExNzQ0OWQ2YWZmNzU0OWRiNTI4YjMzMDVhMTQ3NzkxZTg
 #EXTINF:-1 tvg-id="39" tvg-name="Fox Sports 1 USA",Fox Sports 1 USA
 https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf23/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIzOjE3OTY4MTQxMTIyOTI6YXBpLmNkbmxpdmV0di50djowZTJlM2IwZGMyMWY0YTNkLjFlZTJhYmEzZGYxMjdlYTA0M2JiZGY2NTA5MmI4ZTk0ZThjNzNiNDc2ZWNhNTE1MmM4Yzc1NzU1ZTdiNTVkNzg
+#EXTINF:-1 tvg-id="758" tvg-name="Fox Sports 2 USA",Fox Sports 2 USA
+https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTY4MTQxMTUzMDg6YXBpLmNkbmxpdmV0di50djpjNzYxMzQxMDYxY2IzNDBmLmI0MTk3NTc3NmVhYjI0OTQ4NGExODc5MzdkMDE3OTljODQwYTQxM2E0MThmNjkzMGRjOTgwNGM5ZGM3MWU3NTE

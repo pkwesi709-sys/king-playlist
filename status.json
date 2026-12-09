@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796800660,
-  "generated_at_gmt": "2026-12-09 07:17 GMT",
+  "generated_at": 1796801284,
+  "generated_at_gmt": "2026-12-09 07:28 GMT",
   "live": [
     {
       "id": 343,
@@ -16,6 +16,11 @@
       "id": 39,
       "name": "Fox Sports 1 USA",
       "expires_at": 1796814112
+    },
+    {
+      "id": 758,
+      "name": "Fox Sports 2 USA",
+      "expires_at": 1796814115
     }
   ],
   "epg_programmes": 3,
