@@ -8,3 +8,11 @@ https://api.cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641062/playlist.m3u8?to
 https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf23/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIzOjE3OTY4MTQxMTIyOTI6YXBpLmNkbmxpdmV0di50djowZTJlM2IwZGMyMWY0YTNkLjFlZTJhYmEzZGYxMjdlYTA0M2JiZGY2NTA5MmI4ZTk0ZThjNzNiNDc2ZWNhNTE1MmM4Yzc1NzU1ZTdiNTVkNzg
 #EXTINF:-1 tvg-id="758" tvg-name="Fox Sports 2 USA",Fox Sports 2 USA
 https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTY4MTQxMTUzMDg6YXBpLmNkbmxpdmV0di50djpjNzYxMzQxMDYxY2IzNDBmLmI0MTk3NTc3NmVhYjI0OTQ4NGExODc5MzdkMDE3OTljODQwYTQxM2E0MThmNjkzMGRjOTgwNGM5ZGM3MWU3NTE
+#EXTINF:-1 tvg-id="45" tvg-name="ESPN2 USA",ESPN2 USA
+https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY3OjE3OTY4MTQwODExOTQ6YXBpLmNkbmxpdmV0di50djo4ZjVhM2Y1ZTgyMzZlOGM1LmNhNzI2ZWFlZTA3NDhlNWMwMGZkZmQ5ZWQwZmY5MzYzZWNmNzMxYzc2N2UwYjc2OTJhZDY5ZWQzZmJmMjE0ZTc
+#EXTINF:-1 tvg-id="288" tvg-name="ESPNews",ESPNews
+https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTY4MTQwODQ3MDA6YXBpLmNkbmxpdmV0di50djo1ZjcyMzNhYzk0NzZiYTRkLmRjMzM3MTI3MTA5ZDJhOTQwMDc0ZDhiMWYzOGEyMTVjYzQwNzE0ZDkzYTY2MTVhZGFiMWJkNTFlYWJlMDcxZDA
+#EXTINF:-1 tvg-id="326" tvg-name="Lifetime Network",Lifetime Network
+https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWFlOjE3OTY4MTQxNjgwOTM6YXBpLmNkbmxpdmV0di50djoxNDMzOGU4MTliYTIzYWU4LmM3ZGQ5MGMxN2U3ZTY4NWE3MGZkOGYxOWU1OTljOGM4Y2NhNjMxODNlNzE5ZmYzM2YwMDBmMmFlZWY2OGNiYjU
+#EXTINF:-1 tvg-id="404" tvg-name="NBA TV USA",NBA TV USA
+https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf33/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMzOjE3OTY4MTQyMDEwNjk6YXBpLmNkbmxpdmV0di50djo3M2VkNTZlMTMzMDE2OTM2LmE3NjE3OGI1YTY0NGJjMmJkZWE2ZmFkMzQ2MzNiNTcxOTQwYzExZTkzYWQ4ZmVkZjVkNDZkMGU2NmZhMGYyNmM

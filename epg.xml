@@ -7,7 +7,12 @@
   <channel id="370"><display-name>Astro Cricket</display-name></channel>
   <channel id="39"><display-name>Fox Sports 1 USA</display-name></channel>
   <channel id="758"><display-name>Fox Sports 2 USA</display-name></channel>
+  <channel id="45"><display-name>ESPN2 USA</display-name></channel>
+  <channel id="288"><display-name>ESPNews</display-name></channel>
+  <channel id="326"><display-name>Lifetime Network</display-name></channel>
+  <channel id="404"><display-name>NBA TV USA</display-name></channel>
   <programme start="20261209140000 +0000" stop="20261209160000 +0000" channel="370"><title>🏏 International League T20 : Sharjah Warriors 🇦🇪 vs Abu Dhabi Knight Riders 🇦🇪</title></programme>
   <programme start="20261209174500 +0000" stop="20261209194500 +0000" channel="910"><title>UEFA Champions League : Real Betis 🇪🇸 vs Como 🇮🇹</title></programme>
   <programme start="20261209200000 +0000" stop="20261209220000 +0000" channel="910"><title>UEFA Champions League : Borussia Dortmund 🇩🇪 vs Internazionale 🇮🇹</title></programme>
+  <programme start="20261209230000 +0000" stop="20261210010000 +0000" channel="45"><title>🏀 Men's College Basketball : West Virginia 🇺🇸 vs Pittsburgh 🇺🇸</title></programme>
 </tv>

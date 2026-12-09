@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796801284,
-  "generated_at_gmt": "2026-12-09 07:28 GMT",
+  "generated_at": 1796802565,
+  "generated_at_gmt": "2026-12-09 07:49 GMT",
   "live": [
     {
       "id": 343,
@@ -21,8 +21,28 @@
       "id": 758,
       "name": "Fox Sports 2 USA",
       "expires_at": 1796814115
+    },
+    {
+      "id": 45,
+      "name": "ESPN2 USA",
+      "expires_at": 1796814081
+    },
+    {
+      "id": 288,
+      "name": "ESPNews",
+      "expires_at": 1796814084
+    },
+    {
+      "id": 326,
+      "name": "Lifetime Network",
+      "expires_at": 1796814168
+    },
+    {
+      "id": 404,
+      "name": "NBA TV USA",
+      "expires_at": 1796814201
     }
   ],
-  "epg_programmes": 3,
+  "epg_programmes": 4,
   "epg_url": "https://pkwesi709-sys.github.io/king-playlist/epg.xml"
 }
