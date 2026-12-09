@@ -1,46 +1,46 @@
 {
-  "generated_at": 1796804582,
-  "generated_at_gmt": "2026-12-09 08:23 GMT",
+  "generated_at": 1796815421,
+  "generated_at_gmt": "2026-12-09 11:23 GMT",
   "live": [
     {
       "id": 343,
       "name": "USA Network",
-      "expires_at": 1796818787
+      "expires_at": 1796829641
     },
     {
       "id": 370,
       "name": "Astro Cricket",
-      "expires_at": 1796818918
+      "expires_at": 1796829761
     },
     {
       "id": 39,
       "name": "Fox Sports 1 USA",
-      "expires_at": 1796818927
+      "expires_at": 1796829769
     },
     {
       "id": 758,
       "name": "Fox Sports 2 USA",
-      "expires_at": 1796818935
+      "expires_at": 1796829777
     },
     {
       "id": 45,
       "name": "ESPN2 USA",
-      "expires_at": 1796818945
+      "expires_at": 1796829787
     },
     {
       "id": 288,
       "name": "ESPNews",
-      "expires_at": 1796818959
+      "expires_at": 1796829798
     },
     {
       "id": 326,
       "name": "Lifetime Network",
-      "expires_at": 1796818967
+      "expires_at": 1796829806
     },
     {
       "id": 404,
       "name": "NBA TV USA",
-      "expires_at": 1796818979
+      "expires_at": 1796829817
     }
   ],
   "epg_programmes": 4,
