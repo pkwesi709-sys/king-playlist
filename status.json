@@ -1,0 +1,13 @@
+{
+  "generated_at": 1796777061,
+  "generated_at_gmt": "2026-12-09 00:44 GMT",
+  "live": [
+    {
+      "id": 343,
+      "name": "USA Network",
+      "expires_at": 1796790257
+    }
+  ],
+  "epg_programmes": 0,
+  "epg_url": "https://pkwesi709-sys.github.io/king-playlist/epg.xml"
+}

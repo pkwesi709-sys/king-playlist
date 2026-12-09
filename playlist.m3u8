@@ -1,3 +1,4 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="343" tvg-name="USA Network" group-title="USA",USA Network
+#EXTM3U x-tvg-url="https://pkwesi709-sys.github.io/king-playlist/epg.xml"
+#PLAYLIST:King's channels — auto-updated
+#EXTINF:-1 tvg-id="343" tvg-name="USA Network",USA Network
 https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTY3OTAyNTc5NzQ6YXBpLmNkbmxpdmV0di50djo5YjgxZjE1OWFiMTNmYjQyLjllZjE1NDcyOTgyMjY0ZjQyODc1MmEzM2VhYWU3NTJlODgzN2Y0MjI5ZmE4NzMzYzc4ZDVmOWI2ODFmZDFiMmU
