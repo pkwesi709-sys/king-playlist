@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="https://pkwesi709-sys.github.io/king-playlist/epg.xml"
 #PLAYLIST:King's channels — auto-updated
 #EXTINF:-1 tvg-id="343" tvg-name="USA Network",USA Network
-https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTY4NTQzMjkyMTU6YXBpLmNkbmxpdmV0di50djowMWY2MzZjNTM5NGRhYTVlLjFlN2MxM2M4YmRiNTMyYjM2N2RiNGJkMGQwODE0MzU5MDgyYTg2MDJlMTRhMjgyMGNhMzE0NDZkNGZmNWQ2NmI
+https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTY4NTgxMzkwNDM6YXBpLmNkbmxpdmV0di50djo2OTk1Y2Q5YTNlZWVjMzJlLjg4NWUxMDcyYWFmMTk1ZmFiNGI5YmViMzFmZDVlYTk1NGU1MzEwMThiNDZhYTg3ZjlmOWRiNTU4NjU2Y2U3YjE
 #EXTINF:-1 tvg-id="370" tvg-name="Astro Cricket",Astro Cricket
 https://api.cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641062/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDYyOjE3OTY4NTQ0NjU4NDc6YXBpLmNkbmxpdmV0di50djpkMDY2NTZkNTJlMzEyNWQyLjcxMzMyZGExMjExYTU2ZjM5ZGE2ZGYyNjU5YjBhMWVmODUzZmIyNWFiODcxYTljYzVkNmUyOTgwYTkzZDc4ZDU
 #EXTINF:-1 tvg-id="758" tvg-name="Fox Sports 2 USA",Fox Sports 2 USA
