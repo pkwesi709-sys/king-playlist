@@ -4,11 +4,6 @@
   <channel id="53"><display-name>NBC</display-name></channel>
   <channel id="52"><display-name>CBS</display-name></channel>
   <channel id="910"><display-name>CBS Sports Golazo</display-name></channel>
-  <programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="53"><title>📺 Chicago Med S12, E8</title></programme>
-  <programme start="20261209020000 +0000" stop="20261209040000 +0000" channel="53"><title>📺 Chicago Fire S15, E8</title></programme>
-  <programme start="20261209023000 +0000" stop="20261209043000 +0000" channel="52"><title>📺 The Amazing Race S39, E12 • Finale</title></programme>
-  <programme start="20261209030000 +0000" stop="20261209050000 +0000" channel="53"><title>📺 Chicago P.D. S14, E8</title></programme>
-  <programme start="20261209033000 +0000" stop="20261209053000 +0000" channel="53"><title>📺🇺🇸 Saturday Night Live (SNL USA)</title></programme>
   <programme start="20261209174500 +0000" stop="20261209194500 +0000" channel="910"><title>UEFA Champions League : Real Betis 🇪🇸 vs Como 🇮🇹</title></programme>
   <programme start="20261209200000 +0000" stop="20261209220000 +0000" channel="910"><title>UEFA Champions League : Borussia Dortmund 🇩🇪 vs Internazionale 🇮🇹</title></programme>
 </tv>
