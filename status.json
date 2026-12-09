@@ -1,48 +1,43 @@
 {
-  "generated_at": 1796815421,
-  "generated_at_gmt": "2026-12-09 11:23 GMT",
+  "generated_at": 1796840159,
+  "generated_at_gmt": "2026-12-09 18:15 GMT",
   "live": [
     {
       "id": 343,
       "name": "USA Network",
-      "expires_at": 1796829641
+      "expires_at": 1796854329
     },
     {
       "id": 370,
       "name": "Astro Cricket",
-      "expires_at": 1796829761
-    },
-    {
-      "id": 39,
-      "name": "Fox Sports 1 USA",
-      "expires_at": 1796829769
+      "expires_at": 1796854465
     },
     {
       "id": 758,
       "name": "Fox Sports 2 USA",
-      "expires_at": 1796829777
+      "expires_at": 1796854506
     },
     {
       "id": 45,
       "name": "ESPN2 USA",
-      "expires_at": 1796829787
+      "expires_at": 1796854517
     },
     {
       "id": 288,
       "name": "ESPNews",
-      "expires_at": 1796829798
+      "expires_at": 1796854527
     },
     {
       "id": 326,
       "name": "Lifetime Network",
-      "expires_at": 1796829806
+      "expires_at": 1796854538
     },
     {
       "id": 404,
       "name": "NBA TV USA",
-      "expires_at": 1796829817
+      "expires_at": 1796854554
     }
   ],
-  "epg_programmes": 4,
+  "epg_programmes": 3,
   "epg_url": "https://pkwesi709-sys.github.io/king-playlist/epg.xml"
 }
