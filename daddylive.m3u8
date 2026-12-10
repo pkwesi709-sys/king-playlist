@@ -351,3 +351,15 @@ https://daddylive-resolver-d2so.onrender.com/live/1917268.m3u8
 
 #EXTINF:-1 group-title="Live TV",TEN 2
 https://daddylive-resolver-d2so.onrender.com/live/156010.m3u8
+
+#EXTINF:-1 group-title="Live TV",SKY Sport Austria 2
+https://daddylive-resolver-d2so.onrender.com/live/284074.m3u8
+
+#EXTINF:-1 group-title="Live TV",SKY Sport 8
+https://daddylive-resolver-d2so.onrender.com/live/636925.m3u8
+
+#EXTINF:-1 group-title="Live TV",Sky Sport Arena
+https://daddylive-resolver-d2so.onrender.com/live/692434.m3u8
+
+#EXTINF:-1 group-title="Live TV",Sky Sport NBA
+https://daddylive-resolver-d2so.onrender.com/live/692418.m3u8

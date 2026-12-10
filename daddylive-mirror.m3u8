@@ -13890,9 +13890,7 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%207%20FHD%20DE&cod
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%207%20NZ&code=&user=cdnlivetv&plan=free
 
 #EXTINF:-1 group-title="DaddyLive",SKY Sport 8
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/636925
+https://daddylive-resolver-d2so.onrender.com/live/636925.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport 8 FHD DE
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -13925,9 +13923,7 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%209%20NZ&code=&use
 https://matchora.st/embed/channel/692440
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport Arena
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/692434
+https://daddylive-resolver-d2so.onrender.com/live/692434.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport Arena IT
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -13950,9 +13946,7 @@ https://matchora.st/embed/channel/284075
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=&user=cdnlivetv&plan=free
 
 #EXTINF:-1 group-title="DaddyLive",SKY Sport Austria 2
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/284074
+https://daddylive-resolver-d2so.onrender.com/live/284074.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport Austria 2 FHD AT
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -14178,9 +14172,7 @@ https://matchora.st/embed/channel/692421
 https://tvnow247.top/embed/575/
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport NBA
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/692418
+https://daddylive-resolver-d2so.onrender.com/live/692418.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport News
 #EXTVLCOPT:http-referrer=https://daddylive.day/
