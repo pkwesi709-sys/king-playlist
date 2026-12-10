@@ -1,16 +1,36 @@
 #EXTM3U x-tvg-url="https://pkwesi709-sys.github.io/king-playlist/epg.xml"
-#PLAYLIST:King's channels — auto-updated
-#EXTINF:-1 tvg-id="343" tvg-name="USA Network",USA Network
-https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTY4NjI1NzYzOTg6YXBpLmNkbmxpdmV0di50djpkNjc1YzIzOTQwNjkyMGJmLjZjYmEyNzQ1NzQ2MWFlZDgyZTZkNWExZDBkZmQxNTBmYzJmNDQ5YjQ2YWNiNGUwNjAzYTVmZmRkNDlmM2UyMzY
-#EXTINF:-1 tvg-id="370" tvg-name="Astro Cricket",Astro Cricket
-https://api.cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641062/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDYyOjE3OTY4NjI3NDMxNTY6YXBpLmNkbmxpdmV0di50djplMWVmNDU3YzUyNjcwYjI2LjQ2OTcyZGNhMWI1YjRkNTk3ZDJiODNmZjdlZTZlYmMxNmVjZmVmYjE5ZmUyZjIyZjAxN2Y5NjBiNjk4YzQ2ZjY
-#EXTINF:-1 tvg-id="758" tvg-name="Fox Sports 2 USA",Fox Sports 2 USA
-https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTY4NjI3OTczMjY6YXBpLmNkbmxpdmV0di50djozY2NjNGZkNDZkMzI5MDBjLjlmNGQ3OTM4ZDVmYzg2NDE2N2NkOTQ4ZmU4Yzk1MDU2ZDhkNjYxYjY0NmRlYWIzOWUwYjQyOWIxOTUxZjYyMTA
-#EXTINF:-1 tvg-id="45" tvg-name="ESPN2 USA",ESPN2 USA
-https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cef7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWY3OjE3OTY4NjI4MDk5OTU6YXBpLmNkbmxpdmV0di50djo3ZTcxMWVmYjM0NGE3N2M0LmY2MjY0ZTk2OTg3ZTNlZjE4NzQxMjVjMjVmZjA4Yjg4ZWNkNTRhYzY0NzIwMzUwMzhlYjM2MTVmNjZkMTJiOGY
-#EXTINF:-1 tvg-id="288" tvg-name="ESPNews",ESPNews
-https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTY4NjI4MjQyMTA6YXBpLmNkbmxpdmV0di50djo4MDNlMTg1Y2U3Njc2YTk3LmQxZWE3ZmVhOTRmYzgzMTY5MGZhMDcwOTRlOTU2Y2VjMTA0NjU0ZmQ4OWUxNGQwOGMwODQ3MmE0MDMwOGJiOTE
-#EXTINF:-1 tvg-id="326" tvg-name="Lifetime Network",Lifetime Network
-https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWFlOjE3OTY4NjI4MzMyNjA6YXBpLmNkbmxpdmV0di50djo2NWM3NDk0N2E2NDhiYjc4Ljg5ZjRiNWE2MDA4Njc0MTlmYmU3MjgxN2QxNmQ5MmNmM2M5ZTQ1N2E1MDhjODY1Y2FiZGE4MmQ3NmY0ZGNhM2I
-#EXTINF:-1 tvg-id="404" tvg-name="NBA TV USA",NBA TV USA
-https://api.cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf33/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMzOjE3OTY4NTQ1NTQ0MjA6YXBpLmNkbmxpdmV0di50djo5YTYxNWU2NzJjNjZkMmRjLjZiNGZjZGUzNDY3YjllZjJmNjgyYmVlNDEyOThiMDAwOWZjZTQ4ZjNiNWI3OGUyNWU0ZDczOWNmNWFhZmQ4NTU
+#PLAYLIST:King's premium channels — built Dec 9, 2026 (no DaddyLive)
+#EXTINF:-1 tvg-id="espn-usa" tvg-name="ESPN USA HD",ESPN USA HD
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 tvg-id="espn2-usa" tvg-name="ESPN2 USA HD",ESPN2 USA HD
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 tvg-id="bein-1" tvg-name="beIN Sports English 1",beIN Sports English 1
+http://27.124.71.27/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-id="bein-xtra" tvg-name="beIN SPORTS XTRA",beIN SPORTS XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="cbs-golazo" tvg-name="CBS Sports Golazo Network",CBS Sports Golazo Network
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 tvg-id="paramount-network" tvg-name="Paramount Network US",Paramount Network US
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="espn8-ocho" tvg-name="ESPN8: The Ocho",ESPN8: The Ocho
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 tvg-id="tennis-channel" tvg-name="Tennis Channel",Tennis Channel
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="fifa-plus" tvg-name="FIFA+",FIFA+
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="red-bull-tv" tvg-name="Red Bull TV",Red Bull TV
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="stadium" tvg-name="Stadium",Stadium
+https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="fuel-tv" tvg-name="FUEL TV",FUEL TV
+https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
+#EXTINF:-1 tvg-id="cnn-international" tvg-name="CNN International",CNN International
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-id="cnn-international-na" tvg-name="CNN International North America",CNN International North America
+https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
+#EXTINF:-1 tvg-id="nbc-news-now" tvg-name="NBC News NOW",NBC News NOW
+https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
+#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News",Sky News
+https://i.mjh.nz/.r/sky-news-now.m3u8
+#EXTINF:-1 tvg-id="fox-sports-news-au" tvg-name="Fox Sports News Australia",Fox Sports News Australia
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8

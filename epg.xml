@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-  <channel id="343"><display-name>USA Network</display-name></channel>
-  <channel id="53"><display-name>NBC</display-name></channel>
-  <channel id="52"><display-name>CBS</display-name></channel>
-  <channel id="910"><display-name>CBS Sports Golazo</display-name></channel>
-  <channel id="370"><display-name>Astro Cricket</display-name></channel>
-  <channel id="39"><display-name>Fox Sports 1 USA</display-name></channel>
-  <channel id="758"><display-name>Fox Sports 2 USA</display-name></channel>
-  <channel id="45"><display-name>ESPN2 USA</display-name></channel>
-  <channel id="288"><display-name>ESPNews</display-name></channel>
-  <channel id="326"><display-name>Lifetime Network</display-name></channel>
-  <channel id="404"><display-name>NBA TV USA</display-name></channel>
-  <programme start="20261209200000 +0000" stop="20261209220000 +0000" channel="910"><title>UEFA Champions League : Borussia Dortmund 🇩🇪 vs Internazionale 🇮🇹</title></programme>
-  <programme start="20261209230000 +0000" stop="20261210010000 +0000" channel="45"><title>🏀 Men's College Basketball : West Virginia 🇺🇸 vs Pittsburgh 🇺🇸</title></programme>
+  <channel id="espn-usa"><display-name>ESPN USA HD</display-name></channel>
+  <channel id="espn2-usa"><display-name>ESPN2 USA HD</display-name></channel>
+  <channel id="bein-1"><display-name>beIN Sports English 1</display-name></channel>
+  <channel id="bein-xtra"><display-name>beIN SPORTS XTRA</display-name></channel>
+  <channel id="cbs-golazo"><display-name>CBS Sports Golazo Network</display-name></channel>
+  <channel id="paramount-network"><display-name>Paramount Network US</display-name></channel>
+  <channel id="espn8-ocho"><display-name>ESPN8: The Ocho</display-name></channel>
+  <channel id="tennis-channel"><display-name>Tennis Channel</display-name></channel>
+  <channel id="fifa-plus"><display-name>FIFA+</display-name></channel>
+  <channel id="red-bull-tv"><display-name>Red Bull TV</display-name></channel>
+  <channel id="stadium"><display-name>Stadium</display-name></channel>
+  <channel id="fuel-tv"><display-name>FUEL TV</display-name></channel>
+  <channel id="cnn-international"><display-name>CNN International</display-name></channel>
+  <channel id="cnn-international-na"><display-name>CNN International North America</display-name></channel>
+  <channel id="nbc-news-now"><display-name>NBC News NOW</display-name></channel>
+  <channel id="sky-news"><display-name>Sky News</display-name></channel>
+  <channel id="fox-sports-news-au"><display-name>Fox Sports News Australia</display-name></channel>
 </tv>
