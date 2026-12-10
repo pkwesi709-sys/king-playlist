@@ -114,3 +114,12 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 group-title="Live TV",CBS USA
+#EXTVLCOPT:http-referrer=https://daddylive.li/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
+http://85.237.89.160:9590/usa-s/CBS/index.m3u8
+
+#EXTINF:-1 group-title="Live TV",NBC USA HD
+#EXTVLCOPT:http-referrer=https://daddylive.li/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
+http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
