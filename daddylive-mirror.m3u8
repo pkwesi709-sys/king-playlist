@@ -1156,9 +1156,7 @@ https://matchora.st/embed/channel/1806547
 https://104game.click/player/1/1
 
 #EXTINF:-1 group-title="DaddyLive",beIN Sport 1 EN
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/49226
+https://daddylive-resolver-d2so.onrender.com/live/49226.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",beIN SPORT 2
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -1381,9 +1379,7 @@ https://matchora.st/embed/channel/1903757
 https://matchora.st/embed/channel/913460
 
 #EXTINF:-1 group-title="DaddyLive",beIN Sports 1 (UK)
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/238265
+https://daddylive-resolver-d2so.onrender.com/live/238265.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",beIN Sports 1 638
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -1541,9 +1537,7 @@ https://matchora.st/embed/channel/1903755
 https://matchora.st/embed/channel/913454
 
 #EXTINF:-1 group-title="DaddyLive",beIN Sports 3 (UK)
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/238266
+https://daddylive-resolver-d2so.onrender.com/live/238266.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",beIN Sports 3 643
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -2401,9 +2395,7 @@ https://matchora.st/embed/channel/1917603
 https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20360%20FHD%20PL&code=&user=cdnlivetv&plan=free
 
 #EXTINF:-1 group-title="DaddyLive",Canal+ Extra
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/1916109
+https://daddylive-resolver-d2so.onrender.com/live/1916109.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",CANAL+ Extra 1
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -3471,14 +3463,10 @@ https://matchora.st/embed/channel/1645435
 https://matchora.st/embed/channel/1918187
 
 #EXTINF:-1 group-title="DaddyLive",DAZN (UK)
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/1221178
+https://daddylive-resolver-d2so.onrender.com/live/1221178.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",DAZN 1
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/317036
+https://daddylive-resolver-d2so.onrender.com/live/317036.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",DAZN 1 (FR)
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -3486,9 +3474,7 @@ https://matchora.st/embed/channel/317036
 https://matchora.st/embed/channel/1616922
 
 #EXTINF:-1 group-title="DaddyLive",DAZN 1 (IT)
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/920093
+https://daddylive-resolver-d2so.onrender.com/live/920093.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",DAZN 1 (NL)
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -4336,9 +4322,7 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%203%20FHD%20BG&c
 https://tvnow247.top/embed/465/
 
 #EXTINF:-1 group-title="DaddyLive",Digi Sport 1
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/56119
+https://daddylive-resolver-d2so.onrender.com/live/56119.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Digi Sport 1 FHD RO
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -8606,9 +8590,7 @@ https://matchora.st/embed/channel/2129788
 https://matchora.st/embed/channel/317799
 
 #EXTINF:-1 group-title="DaddyLive",Idman TV
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/2142839
+https://daddylive-resolver-d2so.onrender.com/live/2142839.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Indiana Pacers (NBA)
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -9471,9 +9453,7 @@ https://matchora.st/embed/channel/1432207
 https://matchora.st/embed/channel/2146023
 
 #EXTINF:-1 group-title="DaddyLive",Magenta Sport 3
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/2146022
+https://daddylive-resolver-d2so.onrender.com/live/2146022.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Magenta Sport 3 (C)
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -11311,9 +11291,7 @@ https://matchora.st/embed/channel/836386
 https://matchora.st/embed/channel/2129816
 
 #EXTINF:-1 group-title="DaddyLive",Next Level Sports
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/2151623
+https://daddylive-resolver-d2so.onrender.com/live/2151623.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",NFL
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -12721,9 +12699,7 @@ https://matchora.st/embed/channel/56039
 https://tvnow247.top/embed/584/
 
 #EXTINF:-1 group-title="DaddyLive",Prima Sport 3
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/56111
+https://daddylive-resolver-d2so.onrender.com/live/56111.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Prima Sport 4
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -14119,9 +14095,7 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%208%2
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%209%20HD%20DE&code=&user=cdnlivetv&plan=free
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport Calcio
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/692415
+https://daddylive-resolver-d2so.onrender.com/live/692415.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sport Calcio IT
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -14492,9 +14466,7 @@ https://tvnow247.top/embed/449/
 https://prodigyliquise.ddns.net/sawtuw4t-1803
 
 #EXTINF:-1 group-title="DaddyLive",SKY Sports NZ 1
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/1424318
+https://daddylive-resolver-d2so.onrender.com/live/1424318.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",SKY Sports NZ 2
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -15122,9 +15094,7 @@ https://matchora.st/embed/channel/1917246
 https://matchora.st/embed/channel/845309
 
 #EXTINF:-1 group-title="DaddyLive",Sport Klub 1
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/1917268
+https://daddylive-resolver-d2so.onrender.com/live/1917268.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Sport Klub 2
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -16242,9 +16212,7 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=Telemundo%20FHD%20MX&code=&use
 https://matchora.st/embed/channel/156017
 
 #EXTINF:-1 group-title="DaddyLive",TEN 2
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://matchora.st/embed/channel/156010
+https://daddylive-resolver-d2so.onrender.com/live/156010.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",TEN 3
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -18575,8 +18543,8 @@ http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
+
 #EXTINF:-1 group-title="Live TV",MTV USA
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_MTV/index.m3u8
-
