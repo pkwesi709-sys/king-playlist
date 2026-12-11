@@ -60,7 +60,7 @@ https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
 
-#EXTINF:-1 group-title="Live TV",CNN International
+#EXTINF:-1 tvg-id="CNN.International.de" group-title="Live TV",CNN International
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
@@ -307,10 +307,10 @@ https://daddylive-resolver-d2so.onrender.com/live/636918.m3u8
 #EXTINF:-1 tvg-id="beINSportsUSA.us@SD" group-title="Live TV",beIN Sport 1 EN
 https://daddylive-resolver-d2so.onrender.com/live/49226.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports 1 (UK)
+#EXTINF:-1 tvg-id="beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein" group-title="Live TV",beIN Sports 1 (UK)
 https://daddylive-resolver-d2so.onrender.com/live/238265.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports 3 (UK)
+#EXTINF:-1 tvg-id="beIN_SPORTS3_DIGITAL_Mono_EN.bein" group-title="Live TV",beIN Sports 3 (UK)
 https://daddylive-resolver-d2so.onrender.com/live/238266.m3u8
 
 #EXTINF:-1 group-title="Live TV",Canal+ Extra
@@ -346,7 +346,7 @@ https://daddylive-resolver-d2so.onrender.com/live/692415.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.1.nz" group-title="Live TV",SKY Sports NZ 1
 https://daddylive-resolver-d2so.onrender.com/live/1424318.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sport Klub 1
+#EXTINF:-1 tvg-id="SK.1.HD.(HR).ba" group-title="Live TV",Sport Klub 1
 https://daddylive-resolver-d2so.onrender.com/live/1917268.m3u8
 
 #EXTINF:-1 group-title="Live TV",TEN 2
@@ -370,7 +370,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/38.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us@East" group-title="Live TV",USA Network
 https://daddylive-resolver-d2so.onrender.com/tvnow/343.m3u8
 
-#EXTINF:-1 group-title="Live TV",SuperSport Cricket
+#EXTINF:-1 tvg-id="CRICKET.za" group-title="Live TV",SuperSport Cricket
 https://daddylive-resolver-d2so.onrender.com/tvnow/368.m3u8
 
 #EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" group-title="Live TV",TNT Sports 2 UK
@@ -385,67 +385,67 @@ https://daddylive-resolver-d2so.onrender.com/cdnlive?name=TNT%20Sports%201%20FHD
 #EXTINF:-1 tvg-id="TNT.Sports.5.HD.uk" group-title="Live TV",TNT Sports 5 FHD UK
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=TNT%20Sports%205%20FHD%20UK
 
-#EXTINF:-1 group-title="Live TV",Sky Sports F1 UK
+#EXTINF:-1 tvg-id="SkySp.F1.uk" group-title="Live TV",Sky Sports F1 UK
 https://daddylive-resolver-d2so.onrender.com/tvnow/60.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sky Sports Cricket UK
+#EXTINF:-1 tvg-id="SkySp.Cricket.uk" group-title="Live TV",Sky Sports Cricket UK
 https://daddylive-resolver-d2so.onrender.com/tvnow/65.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sky Sports Golf UK
+#EXTINF:-1 tvg-id="SkySp.Golf.uk" group-title="Live TV",Sky Sports Golf UK
 https://daddylive-resolver-d2so.onrender.com/tvnow/70.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sky Sports Tennis UK
+#EXTINF:-1 tvg-id="SkySp.Tennis.HD.uk" group-title="Live TV",Sky Sports Tennis UK
 https://daddylive-resolver-d2so.onrender.com/tvnow/46.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sky Sports+
+#EXTINF:-1 tvg-id="SkySp+.uk" group-title="Live TV",Sky Sports+
 https://daddylive-resolver-d2so.onrender.com/tvnow/36.m3u8
 
-#EXTINF:-1 group-title="Live TV",TNT Sports 3 UK
+#EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" group-title="Live TV",TNT Sports 3 UK
 https://daddylive-resolver-d2so.onrender.com/tvnow/33.m3u8
 
-#EXTINF:-1 group-title="Live TV",Indosiar
+#EXTINF:-1 tvg-id="Indosiar.id" group-title="Live TV",Indosiar
 https://daddylive-resolver-d2so.onrender.com/tvnow/1.m3u8
 
-#EXTINF:-1 group-title="Live TV",UPL.TV
+#EXTINF:-1 tvg-id="UPL.TV.[UA-UA].ua" group-title="Live TV",UPL.TV
 https://daddylive-resolver-d2so.onrender.com/tvnow/6.m3u8
 
-#EXTINF:-1 group-title="Live TV",Alkass Six
+#EXTINF:-1 tvg-id="Alkass_6_EN.bein" group-title="Live TV",Alkass Six
 https://daddylive-resolver-d2so.onrender.com/tvnow/4.m3u8
 
 #EXTINF:-1 group-title="Live TV",ŠTV 2 Slovenia
 https://daddylive-resolver-d2so.onrender.com/tvnow/7.m3u8
 
-#EXTINF:-1 group-title="Live TV",Blue Sport 2 Live
+#EXTINF:-1 tvg-id="blue.Sport.2.Live.ch" group-title="Live TV",Blue Sport 2 Live
 https://daddylive-resolver-d2so.onrender.com/tvnow/15.m3u8
 
-#EXTINF:-1 group-title="Live TV",V Sport Football
+#EXTINF:-1 tvg-id="[VIAFOHD].V.Sport.Fotboll.HD.se" group-title="Live TV",V Sport Football
 https://daddylive-resolver-d2so.onrender.com/tvnow/18.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena 5 Premium Serbia
+#EXTINF:-1 tvg-id="Arena.PREMIUM.5.rs" group-title="Live TV",Arena 5 Premium Serbia
 https://daddylive-resolver-d2so.onrender.com/tvnow/19.m3u8
 
 #EXTINF:-1 group-title="Live TV",M+ Baloncesto 3 Spain
 https://daddylive-resolver-d2so.onrender.com/tvnow/27.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sport 1 Hungary
+#EXTINF:-1 tvg-id="Sport1.hu" group-title="Live TV",Sport 1 Hungary
 https://daddylive-resolver-d2so.onrender.com/tvnow/28.m3u8
 
-#EXTINF:-1 group-title="Live TV",TNT Sport 1
+#EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" group-title="Live TV",TNT Sport 1
 https://daddylive-resolver-d2so.onrender.com/tvnow/31.m3u8
 
-#EXTINF:-1 group-title="Live TV",EuroSport 2 Greece
+#EXTINF:-1 tvg-id="Eurosport.2.HD.gr" group-title="Live TV",EuroSport 2 Greece
 https://daddylive-resolver-d2so.onrender.com/tvnow/42.m3u8
 
-#EXTINF:-1 group-title="Live TV",CANAL+ Sport Poland
+#EXTINF:-1 tvg-id="CANAL+.Sport.pl" group-title="Live TV",CANAL+ Sport Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/48.m3u8
 
-#EXTINF:-1 group-title="Live TV",Polsat Sport 1 Poland
+#EXTINF:-1 tvg-id="Polsat.Sport.pl" group-title="Live TV",Polsat Sport 1 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/47.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sport TV1 Portugal
+#EXTINF:-1 tvg-id="SPORT.TV1.HD.pt" group-title="Live TV",Sport TV1 Portugal
 https://daddylive-resolver-d2so.onrender.com/tvnow/49.m3u8
 
-#EXTINF:-1 group-title="Live TV",FOX USA
+#EXTINF:-1 tvg-id="Fox.us@East" group-title="Live TV",FOX USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/54.m3u8
 
 
@@ -455,61 +455,61 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/69.m3u8
 #EXTINF:-1 group-title="Live TV",TUDN USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/66.m3u8
 
-#EXTINF:-1 group-title="Live TV",Eleven Sports 1 Poland
+#EXTINF:-1 tvg-id="Eleven.Sports.1.pl" group-title="Live TV",Eleven Sports 1 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/71.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportv2 Brazil
+#EXTINF:-1 tvg-id="SporTV.2.br" group-title="Live TV",Sportv2 Brazil
 https://daddylive-resolver-d2so.onrender.com/tvnow/79.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportv Brazil
+#EXTINF:-1 tvg-id="SporTV.br" group-title="Live TV",Sportv Brazil
 https://daddylive-resolver-d2so.onrender.com/tvnow/78.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportv3 Brazil
+#EXTINF:-1 tvg-id="SporTV.3.br" group-title="Live TV",Sportv3 Brazil
 https://daddylive-resolver-d2so.onrender.com/tvnow/80.m3u8
 
-#EXTINF:-1 group-title="Live TV",ESPN3 Brazil
+#EXTINF:-1 tvg-id="ESPN.3.br" group-title="Live TV",ESPN3 Brazil
 https://daddylive-resolver-d2so.onrender.com/tvnow/83.m3u8
 
-#EXTINF:-1 group-title="Live TV",ESPN4 Brazil
+#EXTINF:-1 tvg-id="ESPN.4.br" group-title="Live TV",ESPN4 Brazil
 https://daddylive-resolver-d2so.onrender.com/tvnow/85.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports MENA 2
+#EXTINF:-1 tvg-id="beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein" group-title="Live TV",beIN Sports MENA 2
 https://daddylive-resolver-d2so.onrender.com/tvnow/92.m3u8
 
-#EXTINF:-1 group-title="Live TV",M. LaLiga
+#EXTINF:-1 tvg-id="M+.LALIGA.TV.es" group-title="Live TV",M. LaLiga
 https://daddylive-resolver-d2so.onrender.com/tvnow/84.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportklub 1 Croatia
+#EXTINF:-1 tvg-id="SK.1.HD.(HR).ba" group-title="Live TV",Sportklub 1 Croatia
 https://daddylive-resolver-d2so.onrender.com/tvnow/101.m3u8
 
 #EXTINF:-1 group-title="Live TV",ERT 2 Greece
 https://daddylive-resolver-d2so.onrender.com/tvnow/110.m3u8
 
-#EXTINF:-1 group-title="Live TV",TSN5 CA
+#EXTINF:-1 tvg-id="TSN.5.ca2" group-title="Live TV",TSN5 CA
 https://daddylive-resolver-d2so.onrender.com/tvnow/115.m3u8
 
-#EXTINF:-1 group-title="Live TV",TSN4
+#EXTINF:-1 tvg-id="TSN.4.ca2" group-title="Live TV",TSN4
 https://daddylive-resolver-d2so.onrender.com/tvnow/114.m3u8
 
-#EXTINF:-1 group-title="Live TV",TSN1
+#EXTINF:-1 tvg-id="TSN.1.ca2" group-title="Live TV",TSN1
 https://daddylive-resolver-d2so.onrender.com/tvnow/111.m3u8
 
-#EXTINF:-1 group-title="Live TV",TSN2 CA
+#EXTINF:-1 tvg-id="TSN.2.ca2" group-title="Live TV",TSN2 CA
 https://daddylive-resolver-d2so.onrender.com/tvnow/112.m3u8
 
 #EXTINF:-1 group-title="Live TV",RMC Sport 2 France
 https://daddylive-resolver-d2so.onrender.com/tvnow/120.m3u8
 
-#EXTINF:-1 group-title="Live TV",TVP Sport Poland
+#EXTINF:-1 tvg-id="TVP.Sport.pl" group-title="Live TV",TVP Sport Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/128.m3u8
 
 #EXTINF:-1 group-title="Live TV",Match! Football 2 Russia
 https://daddylive-resolver-d2so.onrender.com/tvnow/137.m3u8
 
-#EXTINF:-1 group-title="Live TV",5Plus Israel
+#EXTINF:-1 tvg-id="ספורט.5.פלוס.il" group-title="Live TV",5Plus Israel
 https://daddylive-resolver-d2so.onrender.com/tvnow/145.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sport 5 Live Israel
+#EXTINF:-1 tvg-id="ספורט.5.לייב.il" group-title="Live TV",Sport 5 Live Israel
 https://daddylive-resolver-d2so.onrender.com/tvnow/146.m3u8
 
 #EXTINF:-1 group-title="Live TV",Sport 5 Star Israel
@@ -521,16 +521,16 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/149.m3u8
 #EXTINF:-1 group-title="Live TV",DYN DE
 https://daddylive-resolver-d2so.onrender.com/tvnow/153.m3u8
 
-#EXTINF:-1 group-title="Live TV",TV3 MAX Denmark
+#EXTINF:-1 tvg-id="TV3.Max.Denmark.(DK,DA).no" group-title="Live TV",TV3 MAX Denmark
 https://daddylive-resolver-d2so.onrender.com/tvnow/223.m3u8
 
-#EXTINF:-1 group-title="Live TV",M4 Sports Hungary
+#EXTINF:-1 tvg-id="M4.Sport.ro" group-title="Live TV",M4 Sports Hungary
 https://daddylive-resolver-d2so.onrender.com/tvnow/265.m3u8
 
-#EXTINF:-1 group-title="Live TV",V Sport Motor Sweden
+#EXTINF:-1 tvg-id="[VIASMHD].V.Sport.Motor.HD.se" group-title="Live TV",V Sport Motor Sweden
 https://daddylive-resolver-d2so.onrender.com/tvnow/272.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena Adrenalin
+#EXTINF:-1 tvg-id="Arena.Adrenalin.rs" group-title="Live TV",Arena Adrenalin
 https://daddylive-resolver-d2so.onrender.com/tvnow/260.m3u8
 
 #EXTINF:-1 group-title="Live TV",Canal+ Formula 1
@@ -539,25 +539,25 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/273.m3u8
 #EXTINF:-1 group-title="Live TV",CW PIX 11 USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/280.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sky Sport F1 DE
+#EXTINF:-1 tvg-id="Sky.Sport.F1.de" group-title="Live TV",Sky Sport F1 DE
 https://daddylive-resolver-d2so.onrender.com/tvnow/274.m3u8
 
 #EXTINF:-1 group-title="Live TV",Bandsports Brasil
 https://daddylive-resolver-d2so.onrender.com/tvnow/275.m3u8
 
-#EXTINF:-1 group-title="Live TV",CBSSN USA
+#EXTINF:-1 tvg-id="CBSSportsNetworkUSA.us@SD" group-title="Live TV",CBSSN USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/308.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sport TV4 Portugal
+#EXTINF:-1 tvg-id="SPORT.TV4.HD.pt" group-title="Live TV",Sport TV4 Portugal
 https://daddylive-resolver-d2so.onrender.com/tvnow/289.m3u8
 
-#EXTINF:-1 group-title="Live TV",GOLF Channel USA
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" group-title="Live TV",GOLF Channel USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/318.m3u8
 
 #EXTINF:-1 group-title="Live TV",CW USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/300.m3u8
 
-#EXTINF:-1 group-title="Live TV",Willow Cricket
+#EXTINF:-1 tvg-id="WillowSports.us@SD" group-title="Live TV",Willow Cricket
 https://daddylive-resolver-d2so.onrender.com/tvnow/346.m3u8
 
 #EXTINF:-1 group-title="Live TV",beIN SPORTS en Español
@@ -569,7 +569,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/370.m3u8
 #EXTINF:-1 group-title="Live TV",ESPN Deportes
 https://daddylive-resolver-d2so.onrender.com/tvnow/375.m3u8
 
-#EXTINF:-1 group-title="Live TV",Ziggo Sport 5 NL
+#EXTINF:-1 tvg-id="Ziggo.Sport.5.nl" group-title="Live TV",Ziggo Sport 5 NL
 https://daddylive-resolver-d2so.onrender.com/tvnow/383.m3u8
 
 #EXTINF:-1 group-title="Live TV",Win+ Futbol Colombia
@@ -581,28 +581,28 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/395.m3u8
 #EXTINF:-1 group-title="Live TV",MLB TV
 https://daddylive-resolver-d2so.onrender.com/tvnow/399.m3u8
 
-#EXTINF:-1 group-title="Live TV",BTN USA
+#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" group-title="Live TV",BTN USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/397.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportsnet West
+#EXTINF:-1 tvg-id="Sportsnet.West.HD.ca2" group-title="Live TV",Sportsnet West
 https://daddylive-resolver-d2so.onrender.com/tvnow/407.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportsnet Ontario
+#EXTINF:-1 tvg-id="Sportsnet.Ontario.HD.ca2" group-title="Live TV",Sportsnet Ontario
 https://daddylive-resolver-d2so.onrender.com/tvnow/406.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportsnet East
+#EXTINF:-1 tvg-id="Sportsnet.East.ca2" group-title="Live TV",Sportsnet East
 https://daddylive-resolver-d2so.onrender.com/tvnow/408.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportsnet One
+#EXTINF:-1 tvg-id="Sportsnet.One.ca2" group-title="Live TV",Sportsnet One
 https://daddylive-resolver-d2so.onrender.com/tvnow/411.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena Sport 1 Serbia
+#EXTINF:-1 tvg-id="Arena.Sport.1.rs" group-title="Live TV",Arena Sport 1 Serbia
 https://daddylive-resolver-d2so.onrender.com/tvnow/429.m3u8
 
-#EXTINF:-1 group-title="Live TV",Blue Sport 4 Live
+#EXTINF:-1 tvg-id="blue.Sport.4.Live.ch" group-title="Live TV",Blue Sport 4 Live
 https://daddylive-resolver-d2so.onrender.com/tvnow/16.m3u8
 
-#EXTINF:-1 group-title="Live TV",Blue Sport 3 Live
+#EXTINF:-1 tvg-id="blue.Sport.3.Live.ch" group-title="Live TV",Blue Sport 3 Live
 https://daddylive-resolver-d2so.onrender.com/tvnow/17.m3u8
 
 #EXTINF:-1 group-title="Live TV",Magenta Sport 310
@@ -617,37 +617,37 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/22.m3u8
 #EXTINF:-1 group-title="Live TV",M+ Baloncesto 2 Spain
 https://daddylive-resolver-d2so.onrender.com/tvnow/26.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sport 2 Hungary
+#EXTINF:-1 tvg-id="Sport2.hu" group-title="Live TV",Sport 2 Hungary
 https://daddylive-resolver-d2so.onrender.com/tvnow/29.m3u8
 
 #EXTINF:-1 group-title="Live TV",Magenta Sport 302
 https://daddylive-resolver-d2so.onrender.com/tvnow/30.m3u8
 
-#EXTINF:-1 group-title="Live TV",Canal+ Sport 2 Poland
+#EXTINF:-1 tvg-id="CANAL+.Sport.2.pl" group-title="Live TV",Canal+ Sport 2 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/50.m3u8
 
-#EXTINF:-1 group-title="Live TV",CANAL+ SPORT 5 Poland
+#EXTINF:-1 tvg-id="CANAL+.Sport.5.pl" group-title="Live TV",CANAL+ SPORT 5 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/75.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports MENA 4
+#EXTINF:-1 tvg-id="beIN_SPORTS4_DIGITAL_Mono_EN.bein" group-title="Live TV",beIN Sports MENA 4
 https://daddylive-resolver-d2so.onrender.com/tvnow/94.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports MENA 1
+#EXTINF:-1 tvg-id="beIN_SPORTS1_DIGITAL_Mono_EN.bein" group-title="Live TV",beIN Sports MENA 1
 https://daddylive-resolver-d2so.onrender.com/tvnow/91.m3u8
 
 #EXTINF:-1 group-title="Live TV",Magenta Sport 306
 https://daddylive-resolver-d2so.onrender.com/tvnow/86.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports MENA 7
+#EXTINF:-1 tvg-id="beIN_SPORTS7_DIGITAL_Mono_EN.bein" group-title="Live TV",beIN Sports MENA 7
 https://daddylive-resolver-d2so.onrender.com/tvnow/97.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportklub 2 Croatia
+#EXTINF:-1 tvg-id="SK.2.HR.(Portals).ba" group-title="Live TV",Sportklub 2 Croatia
 https://daddylive-resolver-d2so.onrender.com/tvnow/102.m3u8
 
-#EXTINF:-1 group-title="Live TV",Sportklub 4 Croatia
+#EXTINF:-1 tvg-id="SK.4.HD.HR.(Portals).ba" group-title="Live TV",Sportklub 4 Croatia
 https://daddylive-resolver-d2so.onrender.com/tvnow/104.m3u8
 
-#EXTINF:-1 group-title="Live TV",SportKlub 3 Croatia
+#EXTINF:-1 tvg-id="SK.3.HR.(Portals).ba" group-title="Live TV",SportKlub 3 Croatia
 https://daddylive-resolver-d2so.onrender.com/tvnow/103.m3u8
 
 #EXTINF:-1 group-title="Live TV",Magenta Sport 307
@@ -662,70 +662,70 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/108.m3u8
 #EXTINF:-1 group-title="Live TV",Magenta Sport 303
 https://daddylive-resolver-d2so.onrender.com/tvnow/107.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports 2 France
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.fr" group-title="Live TV",beIN Sports 2 France
 https://daddylive-resolver-d2so.onrender.com/tvnow/117.m3u8
 
 #EXTINF:-1 group-title="Live TV",Polsat Sport 3 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/129.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena 2 Premium Serbia
+#EXTINF:-1 tvg-id="Arena.PREMIUM.2.rs" group-title="Live TV",Arena 2 Premium Serbia
 https://daddylive-resolver-d2so.onrender.com/tvnow/135.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena 3 Premium Serbia
+#EXTINF:-1 tvg-id="Arena.PREMIUM.3.rs" group-title="Live TV",Arena 3 Premium Serbia
 https://daddylive-resolver-d2so.onrender.com/tvnow/139.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena 1 Premium Serbia
+#EXTINF:-1 tvg-id="Arena.PREMIUM.1.rs" group-title="Live TV",Arena 1 Premium Serbia
 https://daddylive-resolver-d2so.onrender.com/tvnow/134.m3u8
 
 #EXTINF:-1 group-title="Live TV",Sport 5 Israel
 https://daddylive-resolver-d2so.onrender.com/tvnow/144.m3u8
 
-#EXTINF:-1 group-title="Live TV",Eurosport 1 SE
+#EXTINF:-1 tvg-id="[EUROSHD].Eurosport.1.HD.se" group-title="Live TV",Eurosport 1 SE
 https://daddylive-resolver-d2so.onrender.com/tvnow/231.m3u8
 
-#EXTINF:-1 group-title="Live TV",ESPN 1 NL
+#EXTINF:-1 tvg-id="ESPN.nl" group-title="Live TV",ESPN 1 NL
 https://daddylive-resolver-d2so.onrender.com/tvnow/379.m3u8
 
-#EXTINF:-1 group-title="Live TV",ESPN 2 NL
+#EXTINF:-1 tvg-id="ESPN.2.nl" group-title="Live TV",ESPN 2 NL
 https://daddylive-resolver-d2so.onrender.com/tvnow/386.m3u8
 
-#EXTINF:-1 group-title="Live TV",Ziggo Sport 1 NL
+#EXTINF:-1 tvg-id="Ziggo.Sport.1.nl" group-title="Live TV",Ziggo Sport 1 NL
 https://daddylive-resolver-d2so.onrender.com/tvnow/393.m3u8
 
-#EXTINF:-1 group-title="Live TV",Ziggo Sport 4 NL
+#EXTINF:-1 tvg-id="Ziggo.Sport.4.nl" group-title="Live TV",Ziggo Sport 4 NL
 https://daddylive-resolver-d2so.onrender.com/tvnow/396.m3u8
 
-#EXTINF:-1 group-title="Live TV",Ziggo Sport 2 NL
+#EXTINF:-1 tvg-id="Ziggo.Sport.2.nl" group-title="Live TV",Ziggo Sport 2 NL
 https://daddylive-resolver-d2so.onrender.com/tvnow/398.m3u8
 
-#EXTINF:-1 group-title="Live TV",Digi Sport 3 Romania
+#EXTINF:-1 tvg-id="Digi.Sport.3.ro" group-title="Live TV",Digi Sport 3 Romania
 https://daddylive-resolver-d2so.onrender.com/tvnow/402.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN SPORTS USA
+#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" group-title="Live TV",beIN SPORTS USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/425.m3u8
 
-#EXTINF:-1 group-title="Live TV",Eleven Sports 3 Poland
+#EXTINF:-1 tvg-id="Eleven.Sports.3.pl" group-title="Live TV",Eleven Sports 3 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/428.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena Sport 2 Serbia
+#EXTINF:-1 tvg-id="Arena.Sport.2.rs" group-title="Live TV",Arena Sport 2 Serbia
 https://daddylive-resolver-d2so.onrender.com/tvnow/430.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena Sport 3 Serbia
+#EXTINF:-1 tvg-id="Arena.Sport.3.rs" group-title="Live TV",Arena Sport 3 Serbia
 https://daddylive-resolver-d2so.onrender.com/tvnow/431.m3u8
 
-#EXTINF:-1 group-title="Live TV",Eurosport 2 Poland
+#EXTINF:-1 tvg-id="Eurosport.2.pl" group-title="Live TV",Eurosport 2 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/58.m3u8
 
-#EXTINF:-1 group-title="Live TV",ESPN2 Brazil
+#EXTINF:-1 tvg-id="ESPN.2.br" group-title="Live TV",ESPN2 Brazil
 https://daddylive-resolver-d2so.onrender.com/tvnow/82.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports 1 France
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.fr" group-title="Live TV",beIN Sports 1 France
 https://daddylive-resolver-d2so.onrender.com/tvnow/116.m3u8
 
-#EXTINF:-1 group-title="Live TV",Canal+ Sport France
+#EXTINF:-1 tvg-id="CANAL+SPORT.fr" group-title="Live TV",Canal+ Sport France
 https://daddylive-resolver-d2so.onrender.com/tvnow/122.m3u8
 
-#EXTINF:-1 group-title="Live TV",beIN Sports 3 France
+#EXTINF:-1 tvg-id="beIN.SPORTS.3.fr" group-title="Live TV",beIN Sports 3 France
 https://daddylive-resolver-d2so.onrender.com/tvnow/118.m3u8
 
 #EXTINF:-1 group-title="Live TV",Sport 1 Israel
@@ -734,13 +734,13 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/140.m3u8
 #EXTINF:-1 group-title="Live TV",ESPN2 Argentina
 https://daddylive-resolver-d2so.onrender.com/tvnow/150.m3u8
 
-#EXTINF:-1 group-title="Live TV",Eurosport 2 SE
+#EXTINF:-1 tvg-id="[EURSP2H].Eurosport.2.HD.se" group-title="Live TV",Eurosport 2 SE
 https://daddylive-resolver-d2so.onrender.com/tvnow/232.m3u8
 
-#EXTINF:-1 group-title="Live TV",SEC Network USA
+#EXTINF:-1 tvg-id="SECNetwork.us@SD" group-title="Live TV",SEC Network USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/385.m3u8
 
-#EXTINF:-1 group-title="Live TV",Arena Sport 1 Croatia
+#EXTINF:-1 tvg-id="Arena.Sport.1.HD.hr" group-title="Live TV",Arena Sport 1 Croatia
 https://daddylive-resolver-d2so.onrender.com/tvnow/432.m3u8
 
 #EXTINF:-1 group-title="Live TV",PPV Feed 68
