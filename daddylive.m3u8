@@ -10,10 +10,6 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" group-title="beIN Sports",beIN Sports English 1
-#EXTVLCOPT:http-referrer=https://daddylive.li/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
 
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" group-title="beIN Sports",beIN SPORTS XTRA
 #EXTVLCOPT:http-referrer=https://daddylive.li/
@@ -133,10 +129,6 @@ http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
-#EXTINF:-1 tvg-id="BigTenNetwork.us@SD" group-title="ESPN & US National",Big Ten Network
-#EXTVLCOPT:http-referrer=https://daddylive.li/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-http://23.237.104.106:8080/USA_BTN/index.m3u8
 
 #EXTINF:-1 tvg-id="BloombergTV.us@US" group-title="News & General",Bloomberg TV
 #EXTVLCOPT:http-referrer=https://daddylive.li/
@@ -248,10 +240,7 @@ http://23.237.104.106:8080/USA_OWN/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 
-#EXTINF:-1 tvg-id="SECNetwork.us@SD" group-title="ESPN & US National",SEC Network
-#EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="ShowtimeFamilyZone.us@East" group-title="General Entertainment",Showtime Family Zone
 #EXTVLCOPT:http-referrer=https://daddylive.li/
@@ -304,8 +293,6 @@ https://daddylive-resolver-d2so.onrender.com/live/692391.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.1.de" group-title="Sky Sports International",SKY Sport 1
 https://daddylive-resolver-d2so.onrender.com/live/636918.m3u8
 
-#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" group-title="beIN Sports",beIN Sport 1 EN
-https://daddylive-resolver-d2so.onrender.com/live/49226.m3u8
 
 #EXTINF:-1 tvg-id="beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein" group-title="beIN Sports",beIN Sports 1 (UK)
 https://daddylive-resolver-d2so.onrender.com/live/238265.m3u8
@@ -346,11 +333,7 @@ https://daddylive-resolver-d2so.onrender.com/live/692415.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.1.nz" group-title="Sky Sports International",SKY Sports NZ 1
 https://daddylive-resolver-d2so.onrender.com/live/1424318.m3u8
 
-#EXTINF:-1 tvg-id="SK.1.HD.(HR).ba" group-title="Sportklub",Sport Klub 1
-https://daddylive-resolver-d2so.onrender.com/live/1917268.m3u8
 
-#EXTINF:-1 tvg-id="Ten.2.in" group-title="Asian & Oceanian Sports",TEN 2
-https://daddylive-resolver-d2so.onrender.com/live/156010.m3u8
 
 #EXTINF:-1 tvg-id="Sky.Sport.Austria.2.HD.de" group-title="Sky Sports International",SKY Sport Austria 2
 https://daddylive-resolver-d2so.onrender.com/live/284074.m3u8
@@ -433,8 +416,6 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/27.m3u8
 #EXTINF:-1 tvg-id="Sport1.hu" group-title="Hungarian Sports",Sport 1 Hungary
 https://daddylive-resolver-d2so.onrender.com/tvnow/28.m3u8
 
-#EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" group-title="TNT Sports UK",TNT Sport 1
-https://daddylive-resolver-d2so.onrender.com/tvnow/31.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport.2.HD.gr" group-title="Eurosport",EuroSport 2 Greece
 https://daddylive-resolver-d2so.onrender.com/tvnow/42.m3u8
@@ -1052,7 +1033,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/879.m3u8
 https://daddylive-resolver-d2so.onrender.com/tvnow/882.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.Tennis.de" group-title="Sky Sports International",Sky Sports Tennis Germany
 https://daddylive-resolver-d2so.onrender.com/tvnow/884.m3u8
-#EXTINF:-1 group-title="Asian & Oceanian Sports",SONY TEN 2 HD
+#EXTINF:-1 tvg-id="Ten.2.in" group-title="Asian & Oceanian Sports",SONY TEN 2 HD
 https://daddylive-resolver-d2so.onrender.com/tvnow/886.m3u8
 #EXTINF:-1 tvg-id="ESPN.3.nl" group-title="Ziggo Sport & Dutch",ESPN 3 NL
 https://daddylive-resolver-d2so.onrender.com/tvnow/888.m3u8
