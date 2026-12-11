@@ -61,7 +61,7 @@ https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_r
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 
-#EXTINF:-1 group-title="News & General",CNN International North America
+#EXTINF:-1 tvg-id="CNN.International.us2" group-title="News & General",CNN International North America
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
@@ -140,7 +140,7 @@ http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Bounce
+#EXTINF:-1 tvg-id="Bounce.TV.us2" group-title="General Entertainment",Bounce
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
@@ -215,7 +215,7 @@ http://23.237.104.106:8080/USA_IFC/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MTV Live
+#EXTINF:-1 tvg-id="MTVLIVE.us2" group-title="General Entertainment",MTV Live
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
@@ -235,7 +235,7 @@ http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_OWN/index.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Revolt
+#EXTINF:-1 tvg-id="Revolt.HD.us2" group-title="General Entertainment",Revolt
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
@@ -277,7 +277,7 @@ http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 
-#EXTINF:-1 group-title="US Regional Sports",Yes Network
+#EXTINF:-1 tvg-id="Yes.Network.us2" group-title="US Regional Sports",Yes Network
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
@@ -321,7 +321,7 @@ https://daddylive-resolver-d2so.onrender.com/live/2142839.m3u8
 #EXTINF:-1 group-title="German Sports",Magenta Sport 3
 https://daddylive-resolver-d2so.onrender.com/live/2146022.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",Next Level Sports
+#EXTINF:-1 tvg-id="Next.Level.Sports.HD.us2" group-title="ESPN & US National",Next Level Sports
 https://daddylive-resolver-d2so.onrender.com/live/2151623.m3u8
 
 #EXTINF:-1 tvg-id="Prima.Sport.3.ro" group-title="Digi Sport & Prima Sport",Prima Sport 3
@@ -436,7 +436,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/54.m3u8
 #EXTINF:-1 group-title="Other Sports",Triller Tv
 https://daddylive-resolver-d2so.onrender.com/tvnow/69.m3u8
 
-#EXTINF:-1 group-title="Latin American Sports",TUDN USA
+#EXTINF:-1 tvg-id="TUDN.us2" group-title="Latin American Sports",TUDN USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/66.m3u8
 
 #EXTINF:-1 tvg-id="Eleven.Sports.1.HD.pl" group-title="Eleven Sports & Polsat",Eleven Sports 1 Poland
@@ -544,13 +544,13 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/300.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" group-title="Asian & Oceanian Sports",Willow Cricket
 https://daddylive-resolver-d2so.onrender.com/tvnow/346.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN SPORTS en Español
+#EXTINF:-1 tvg-id="beIN.Sports.En.Español.HD.us2" group-title="beIN Sports",beIN SPORTS en Español
 https://daddylive-resolver-d2so.onrender.com/tvnow/372.m3u8
 
 #EXTINF:-1 group-title="Asian & Oceanian Sports",Astro Cricket
 https://daddylive-resolver-d2so.onrender.com/tvnow/370.m3u8
 
-#EXTINF:-1 group-title="Latin American Sports",ESPN Deportes
+#EXTINF:-1 tvg-id="ESPN.Deportes.HD.us2" group-title="Latin American Sports",ESPN Deportes
 https://daddylive-resolver-d2so.onrender.com/tvnow/375.m3u8
 
 #EXTINF:-1 tvg-id="Ziggo.Sport.5.nl" group-title="Ziggo Sport & Dutch",Ziggo Sport 5 NL
@@ -803,21 +803,21 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/460.m3u8
 https://daddylive-resolver-d2so.onrender.com/tvnow/463.m3u8
 #EXTINF:-1 tvg-id="Canal+.Sport.360.ch" group-title="Canal+",Canal+ Sport 360
 https://daddylive-resolver-d2so.onrender.com/tvnow/464.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",Diema Sport Bulgaria
+#EXTINF:-1 tvg-id="Diema.Sport.HD.bg" group-title="Bulgarian Sports",Diema Sport Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/465.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",Diema Sport 2 Bulgaria
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.bg" group-title="Bulgarian Sports",Diema Sport 2 Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/466.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",Diema Sport 3 Bulgaria
+#EXTINF:-1 tvg-id="Diema.Sport.3.bg" group-title="Bulgarian Sports",Diema Sport 3 Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/467.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",Nova Sport Bulgaria
+#EXTINF:-1 tvg-id="Нова.Спорт.bg" group-title="Bulgarian Sports",Nova Sport Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/468.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",MAX Sport 1 Bulgaria
+#EXTINF:-1 tvg-id="MAX.Sport.1.bg" group-title="Bulgarian Sports",MAX Sport 1 Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/472.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",MAX Sport 2 Bulgaria
+#EXTINF:-1 tvg-id="MAX.Sport.2.bg" group-title="Bulgarian Sports",MAX Sport 2 Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/473.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",MAX Sport 3 Bulgaria
+#EXTINF:-1 tvg-id="MAX.Sport.3.bg" group-title="Bulgarian Sports",MAX Sport 3 Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/474.m3u8
-#EXTINF:-1 group-title="Bulgarian Sports",MAX Sport 4 Bulgaria
+#EXTINF:-1 tvg-id="MAX.Sport.4.bg" group-title="Bulgarian Sports",MAX Sport 4 Bulgaria
 https://daddylive-resolver-d2so.onrender.com/tvnow/475.m3u8
 #EXTINF:-1 tvg-id="beIN.SPORTS.MAX.4.fr" group-title="beIN Sports",beIN Sports MAX 4 France
 https://daddylive-resolver-d2so.onrender.com/tvnow/494.m3u8
@@ -913,7 +913,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/637.m3u8
 https://daddylive-resolver-d2so.onrender.com/tvnow/638.m3u8
 #EXTINF:-1 group-title="Latin American Sports",TNT SPORTS Premium HD Chile
 https://daddylive-resolver-d2so.onrender.com/tvnow/642.m3u8
-#EXTINF:-1 group-title="Latin American Sports",FOX Deportes
+#EXTINF:-1 tvg-id="Fox.Deportes.HD.us2" group-title="Latin American Sports",FOX Deportes
 https://daddylive-resolver-d2so.onrender.com/tvnow/643.m3u8
 #EXTINF:-1 tvg-id="L'Equipe.ch" group-title="French Sports",L'Equipe France
 https://daddylive-resolver-d2so.onrender.com/tvnow/645.m3u8
@@ -959,13 +959,13 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/753.m3u8
 https://daddylive-resolver-d2so.onrender.com/tvnow/754.m3u8
 #EXTINF:-1 group-title="US Regional Sports",NBCS California USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/755.m3u8
-#EXTINF:-1 group-title="ESPN & US National",Fox Soccer Plus
+#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.us2" group-title="ESPN & US National",Fox Soccer Plus
 https://daddylive-resolver-d2so.onrender.com/tvnow/756.m3u8
 #EXTINF:-1 tvg-id="The.Fight.Network.ca2" group-title="Other Sports",Fight Network USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/757.m3u8
 #EXTINF:-1 tvg-id="FoxSports2.us@HD" group-title="ESPN & US National",Fox Sports 2 USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/758.m3u8
-#EXTINF:-1 group-title="US Regional Sports",SNY USA
+#EXTINF:-1 tvg-id="SNY.SportsNet.New.York.HD.us2" group-title="US Regional Sports",SNY USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/759.m3u8
 #EXTINF:-1 group-title="US Regional Sports",NESN USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/762.m3u8
@@ -987,7 +987,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/772.m3u8
 https://daddylive-resolver-d2so.onrender.com/tvnow/773.m3u8
 #EXTINF:-1 group-title="Greek Sports",ANT+ F1 Greece
 https://daddylive-resolver-d2so.onrender.com/tvnow/774.m3u8
-#EXTINF:-1 group-title="US Regional Sports",Chicago Sports Network
+#EXTINF:-1 tvg-id="CHSN.Chicago.Sports.Network.us2" group-title="US Regional Sports",Chicago Sports Network
 https://daddylive-resolver-d2so.onrender.com/tvnow/776.m3u8
 #EXTINF:-1 group-title="US Regional Sports",NBCS Philadelphia USA
 https://daddylive-resolver-d2so.onrender.com/tvnow/777.m3u8
@@ -1053,9 +1053,9 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/915.m3u8
 https://daddylive-resolver-d2so.onrender.com/tvnow/916.m3u8
 #EXTINF:-1 group-title="DAZN",DAZN MotoGP ES
 https://daddylive-resolver-d2so.onrender.com/tvnow/918.m3u8
-#EXTINF:-1 group-title="US Regional Sports",SportsNet Pittsburgh
+#EXTINF:-1 tvg-id="SportsNet.Pittsburgh.HD.us2" group-title="US Regional Sports",SportsNet Pittsburgh
 https://daddylive-resolver-d2so.onrender.com/tvnow/922.m3u8
-#EXTINF:-1 group-title="US Regional Sports",Altitude Sports
+#EXTINF:-1 tvg-id="Altitude.Sports.us2" group-title="US Regional Sports",Altitude Sports
 https://daddylive-resolver-d2so.onrender.com/tvnow/923.m3u8
 #EXTINF:-1 group-title="Latin American Sports",Fox Sports 1 MX
 https://daddylive-resolver-d2so.onrender.com/tvnow/929.m3u8
@@ -1093,7 +1093,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/994.m3u8
 https://daddylive-resolver-d2so.onrender.com/tvnow/995.m3u8
 #EXTINF:-1 group-title="Eleven Sports & Polsat",Polsat Sport Extra 4 Poland
 https://daddylive-resolver-d2so.onrender.com/tvnow/996.m3u8
-#EXTINF:-1 group-title="Other Sports",ČT Sport CZ
+#EXTINF:-1 tvg-id="ČT.sport.cz" group-title="Other Sports",ČT Sport CZ
 https://daddylive-resolver-d2so.onrender.com/tvnow/1033.m3u8
 #EXTINF:-1 tvg-id="TNT.Sports.8.HD.uk" group-title="TNT Sports UK",TNT Sports 8 UK
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=TNT%20Sports%208%20UK
