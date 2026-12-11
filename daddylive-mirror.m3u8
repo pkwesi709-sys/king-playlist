@@ -14086,9 +14086,7 @@ https://matchora.st/embed/channel/1424309
 https://prodigyliquise.ddns.net/kzd3hrqz-4314
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sports Premier League FHD UK
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Premier%20League%20FHD%20UK&code=&user=cdnlivetv&plan=free
+https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Sky%20Sports%20Premier%20League%20FHD%20UK
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sports Racing
 #EXTVLCOPT:http-referrer=https://daddylive.day/
