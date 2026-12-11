@@ -1117,3 +1117,13 @@ https://daddylive-resolver-d2so.onrender.com/live/49226.m3u8
 http://23.237.104.106:8080/USA_BTN/index.m3u8
 #EXTINF:-1 tvg-id="SK.1.HD.(HR).ba" group-title="Backup",Sport Klub 1
 https://daddylive-resolver-d2so.onrender.com/live/1917268.m3u8
+#EXTINF:-1 tvg-id="ESPN.us@SD" group-title="Backup",ESPN USA
+https://daddylive-resolver-d2so.onrender.com/tvnow/44.m3u8
+#EXTINF:-1 tvg-id="Sky.Sport.1.nz" group-title="Backup",Sky Sport 1 NZ
+https://daddylive-resolver-d2so.onrender.com/tvnow/588.m3u8
+#EXTINF:-1 tvg-id="Yes.Network.us2" group-title="Backup",YES USA
+https://daddylive-resolver-d2so.onrender.com/tvnow/763.m3u8
+#EXTINF:-1 tvg-id="Sky.Sport.Calcio.it" group-title="Backup",Sky Sport Calcio IT
+https://daddylive-resolver-d2so.onrender.com/tvnow/870.m3u8
+#EXTINF:-1 tvg-id="Sky.Sport.Arena.it" group-title="Backup",Sky Sport Arena IT
+https://daddylive-resolver-d2so.onrender.com/tvnow/462.m3u8
