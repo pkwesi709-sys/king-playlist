@@ -14433,9 +14433,7 @@ https://prodigyliquise.ddns.net/n58ajgfx-472
 https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sports Main Event UK
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://tvnow247.top/embed/38/
+https://daddylive-resolver-d2so.onrender.com/tvnow/38.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sports Mix
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -15879,9 +15877,7 @@ https://matchora.st/embed/channel/425313
 https://matchora.st/embed/channel/554982
 
 #EXTINF:-1 group-title="DaddyLive",SuperSport Cricket
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://tvnow247.top/embed/368/
+https://daddylive-resolver-d2so.onrender.com/tvnow/368.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",SuperSport Football
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -16502,9 +16498,7 @@ https://tvnow247.top/embed/3002/
 https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=&user=cdnlivetv&plan=free
 
 #EXTINF:-1 group-title="DaddyLive",TNT Sports 2 UK
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://tvnow247.top/embed/32/
+https://daddylive-resolver-d2so.onrender.com/tvnow/32.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",TNT Sports 3
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -17352,9 +17346,7 @@ https://streamtp-golden1.click/global1.php?stream=univision_usa
 https://tvnow247.top/embed/6/
 
 #EXTINF:-1 group-title="DaddyLive",USA Network
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://tvnow247.top/embed/343/
+https://daddylive-resolver-d2so.onrender.com/tvnow/343.m3u8
 
 #EXTINF:-1 group-title="DaddyLive",USA Network US
 #EXTVLCOPT:http-referrer=https://daddylive.day/
