@@ -375,3 +375,12 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/368.m3u8
 
 #EXTINF:-1 group-title="Live TV",TNT Sports 2 UK
 https://daddylive-resolver-d2so.onrender.com/tvnow/32.m3u8
+
+#EXTINF:-1 group-title="Live TV",Sky Sports Football FHD UK
+https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Sky%20Sports%20Football%20FHD%20UK
+
+#EXTINF:-1 group-title="Live TV",TNT Sports 1 FHD UK
+https://daddylive-resolver-d2so.onrender.com/cdnlive?name=TNT%20Sports%201%20FHD%20UK
+
+#EXTINF:-1 group-title="Live TV",TNT Sports 5 FHD UK
+https://daddylive-resolver-d2so.onrender.com/cdnlive?name=TNT%20Sports%205%20FHD%20UK

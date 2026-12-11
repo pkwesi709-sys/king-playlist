@@ -14388,9 +14388,7 @@ https://tvnow247.top/embed/60/
 https://prodigyliquise.ddns.net/a80q8j3i-2187
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sports Football FHD UK
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Football%20FHD%20UK&code=&user=cdnlivetv&plan=free
+https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Sky%20Sports%20Football%20FHD%20UK
 
 #EXTINF:-1 group-title="DaddyLive",Sky Sports Football UK
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -16473,9 +16471,7 @@ https://matchora.st/embed/channel/926449
 https://prodigyliquise.ddns.net/e0lyrkhr-1002
 
 #EXTINF:-1 group-title="DaddyLive",TNT Sports 1 FHD UK
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20FHD%20UK&code=&user=cdnlivetv&plan=free
+https://daddylive-resolver-d2so.onrender.com/cdnlive?name=TNT%20Sports%201%20FHD%20UK
 
 #EXTINF:-1 group-title="DaddyLive",TNT Sports 1 UK
 #EXTVLCOPT:http-referrer=https://daddylive.day/
@@ -16531,9 +16527,7 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%204%20FHD%20UK&co
 https://matchora.st/embed/channel/1004550
 
 #EXTINF:-1 group-title="DaddyLive",TNT Sports 5 FHD UK
-#EXTVLCOPT:http-referrer=https://daddylive.day/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
-https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%205%20FHD%20UK&code=&user=cdnlivetv&plan=free
+https://daddylive-resolver-d2so.onrender.com/cdnlive?name=TNT%20Sports%205%20FHD%20UK
 
 #EXTINF:-1 group-title="DaddyLive",TNT Sports 6 UK
 #EXTVLCOPT:http-referrer=https://daddylive.day/
