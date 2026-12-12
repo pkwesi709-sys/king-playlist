@@ -107,10 +107,10 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/756.m3u8
 #EXTINF:-1 tvg-id="FoxSports2.us@HD" group-title="ESPN & US National",Fox Sports 2 USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/758.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",CBS Sports Golazo [tvnow]
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/c2a1d606b69b3fe5f78bf9e185ba10c4fe9b3907165b9e4630fab08f5dcbd609-256.webp" group-title="ESPN & US National",CBS Sports Golazo [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/910.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",CBS Sports Golazo Network FHD US [cdnlive]
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/c2a1d606b69b3fe5f78bf9e185ba10c4fe9b3907165b9e4630fab08f5dcbd609-256.webp" group-title="ESPN & US National",CBS Sports Golazo Network FHD US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=CBS%20Sports%20Golazo%20Network%20FHD%20US
 
 #EXTINF:-1 group-title="ESPN & US National",ESPN 1 MX [tvnow]
@@ -128,31 +128,31 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/927.m3u8
 #EXTINF:-1 group-title="ESPN & US National",ESPN 4 MX [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/928.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",ESPN 4 FHD NL [cdnlive]
+#EXTINF:-1 tvg-id="ESPN.4.nl" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_200039_100000/channelLogo?type=channel" group-title="ESPN & US National",ESPN 4 FHD NL [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ESPN%204%20FHD%20NL
 
 #EXTINF:-1 group-title="ESPN & US National",ESPN FHD ARG [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ESPN%20FHD%20ARG
 
-#EXTINF:-1 group-title="ESPN & US National",ESPN Brasil [tvnow]
+#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://www.clarotvmais.com.br/img/channels/espn.png" group-title="ESPN & US National",ESPN Brasil [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/81.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",ESPN Brasil HD BR [cdnlive]
+#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://www.clarotvmais.com.br/img/channels/espn.png" group-title="ESPN & US National",ESPN Brasil HD BR [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ESPN%20Brasil%20HD%20BR
 
-#EXTINF:-1 group-title="ESPN & US National",ESPN Deportes US [cdnlive]
+#EXTINF:-1 tvg-id="ESPN.Deportes.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s71914_ll_h15_aa.png?w=360&h=270" group-title="ESPN & US National",ESPN Deportes US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ESPN%20Deportes%20US
 
 #EXTINF:-1 group-title="ESPN & US National",ESPN Premium Argentina [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/387.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",ESPN SEC Network US [cdnlive]
+#EXTINF:-1 tvg-id="SECNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-title="ESPN & US National",ESPN SEC Network US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ESPN%20SEC%20Network%20US
 
-#EXTINF:-1 group-title="ESPN & US National",ESPN U FHD US [cdnlive]
+#EXTINF:-1 tvg-id="ESPNU.us@SD" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="ESPN & US National",ESPN U FHD US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ESPN%20U%20FHD%20US
 
-#EXTINF:-1 group-title="ESPN & US National",ESPN HD US [cdnlive]
+#EXTINF:-1 tvg-id="ESPN.us@SD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="ESPN & US National",ESPN HD US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ESPN%20HD%20US
 
 #EXTINF:-1 group-title="ESPN & US National",Fox Sports 2 MX [tvnow]
@@ -173,10 +173,10 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/787.m3u8
 #EXTINF:-1 group-title="ESPN & US National",Fox Sports Premium MX [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/830.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",NFL Network [tvnow]
+#EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="ESPN & US National",NFL Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/405.m3u8
 
-#EXTINF:-1 group-title="ESPN & US National",NHL Network USA [tvnow]
+#EXTINF:-1 tvg-id="NHLNetwork.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/d5991932c06a3b948fe872e2fc4af1e535ec82b98862eda9c0cb326d617b1dc1-256.webp" group-title="ESPN & US National",NHL Network USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/663.m3u8
 
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" group-title="beIN Sports",beIN SPORTS XTRA [direct]
@@ -241,31 +241,31 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/500.m3u8
 #EXTINF:-1 group-title="beIN Sports",beIN Sports Malaysia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/712.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN Sports 2 Malaysia [tvnow]
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.my" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/466_144.png" group-title="beIN Sports",beIN Sports 2 Malaysia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/713.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN Sports 3 Malaysia [tvnow]
+#EXTINF:-1 tvg-id="beIN.SPORTS.3.my" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/313_144.png" group-title="beIN Sports",beIN Sports 3 Malaysia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/714.m3u8
 
 #EXTINF:-1 group-title="beIN Sports",beIN SPORTS 1 English [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/61.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN SPORTS 1 Turkey [tvnow]
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.tr" group-title="beIN Sports",beIN SPORTS 1 Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/62.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN SPORTS 2 FR HD [cdnlive]
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.fr" tvg-logo="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" group-title="beIN Sports",beIN SPORTS 2 FR HD [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=beIN%20SPORTS%202%20FR%20HD
 
-#EXTINF:-1 group-title="beIN Sports",beIN SPORTS 2 Turkey [tvnow]
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.tr" group-title="beIN Sports",beIN SPORTS 2 Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/63.m3u8
 
 #EXTINF:-1 group-title="beIN Sports",beIN Sports 3 Arabic [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/93.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN SPORTS 3 Turkey [tvnow]
+#EXTINF:-1 tvg-id="beIN.SPORTS.3.tr" group-title="beIN Sports",beIN SPORTS 3 Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/64.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN SPORTS 4 Turkey [tvnow]
+#EXTINF:-1 tvg-id="beIN.SPORTS.4.tr" group-title="beIN Sports",beIN SPORTS 4 Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/67.m3u8
 
 #EXTINF:-1 group-title="beIN Sports",beIN Sports 5 Arabic [tvnow]
@@ -280,7 +280,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/96.m3u8
 #EXTINF:-1 group-title="beIN Sports",beIN Sports 8 Arabic [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/98.m3u8
 
-#EXTINF:-1 group-title="beIN Sports",beIN Sports Max 6 HD FR [cdnlive]
+#EXTINF:-1 tvg-id="beIN.SPORTS.MAX.6.fr" group-title="beIN Sports",beIN Sports Max 6 HD FR [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=beIN%20Sports%20Max%206%20HD%20FR
 
 #EXTINF:-1 group-title="beIN Sports",beIN Sports MENA 5 [tvnow]
@@ -444,7 +444,7 @@ http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz West [direct]
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="General Entertainment",Starz West [direct]
 #EXTVLCOPT:http-referrer=https://daddylive.li/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
@@ -506,52 +506,52 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/727.m3u8
 #EXTINF:-1 group-title="General Entertainment",20 Mediaset Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/857.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",3sat DE [tvnow]
+#EXTINF:-1 tvg-id="3sat.de" group-title="General Entertainment",3sat DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/726.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",6'eren Denmark [tvnow]
+#EXTINF:-1 tvg-id="6'eren.dk" tvg-logo="https://s.c.dk/tvlab/tvicons/prd6eren_1716292859_logo_large.png" group-title="General Entertainment",6'eren Denmark [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/800.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",A&E USA [tvnow]
+#EXTINF:-1 tvg-id="AE.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="General Entertainment",A&E USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/302.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",A Spor Turkey [tvnow]
+#EXTINF:-1 tvg-id="A.SPOR.HD.tr" group-title="General Entertainment",A Spor Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/1011.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",ABC US [cdnlive]
+#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/KTVX2022LOGO.svg" group-title="General Entertainment",ABC US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ABC%20US
 
-#EXTINF:-1 group-title="General Entertainment",ABC USA [tvnow]
+#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/KTVX2022LOGO.svg" group-title="General Entertainment",ABC USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/51.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",AHC (American Heroes Channel) [tvnow]
+#EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="General Entertainment",AHC (American Heroes Channel) [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/206.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",AMC USA [tvnow]
+#EXTINF:-1 tvg-id="AMC.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="General Entertainment",AMC USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/303.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Animal Planet [tvnow]
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="General Entertainment",Animal Planet [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/304.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Antena 3 Spain [tvnow]
+#EXTINF:-1 tvg-id="Antena.3.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/2-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/2-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/2-square.jpg" alt="Antena 3" group-title="General Entertainment",Antena 3 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/531.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Antenna TV USA [tvnow]
+#EXTINF:-1 tvg-id="Antenna.TV.us2" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v3/70248-224D0.png" group-title="General Entertainment",Antenna TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/283.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Arte DE [tvnow]
+#EXTINF:-1 tvg-id="ARTE.de" group-title="General Entertainment",Arte DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/725.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",ATV Turkey [tvnow]
+#EXTINF:-1 tvg-id="ATV.HD.tr" group-title="General Entertainment",ATV Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/1000.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Automoto La chaîne [tvnow]
+#EXTINF:-1 tvg-id="Automoto.la.chaine.fr" group-title="General Entertainment",Automoto La chaîne [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/961.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",AXN Movies Portugal [tvnow]
+#EXTINF:-1 tvg-id="AXN.Movies.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FAXNMoviesHD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",AXN Movies Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/717.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",AXS TV USA [tvnow]
+#EXTINF:-1 tvg-id="AXS.TV.us2" tvg-logo="http://dtil.tmsimg.com/assets/s28506_ll_h15_ab.png?w=360&h=270" group-title="General Entertainment",AXS TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/742.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Azteca 7 MX [tvnow]
@@ -563,10 +563,10 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/934.m3u8
 #EXTINF:-1 group-title="General Entertainment",Barca TV Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/522.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",BET UHD US [cdnlive]
+#EXTINF:-1 tvg-id="BET.us@East" tvg-logo="https://i.imgur.com/copIbc9.png" group-title="General Entertainment",BET UHD US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=BET%20UHD%20US
 
-#EXTINF:-1 group-title="General Entertainment",BET USA [tvnow]
+#EXTINF:-1 tvg-id="BET.us@East" tvg-logo="https://i.imgur.com/copIbc9.png" group-title="General Entertainment",BET USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/306.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",BNT 1 Bulgaria [tvnow]
@@ -584,79 +584,79 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/648.m3u8
 #EXTINF:-1 group-title="General Entertainment",BR Fernsehen DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/737.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",C SPAN 1 [tvnow]
+#EXTINF:-1 tvg-id="CSPAN.us2" tvg-logo="http://dtil.tmsimg.com/assets/s10161_ll_h15_ad.png?w=360&h=270" group-title="General Entertainment",C SPAN 1 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/750.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Canal 11 PT [cdnlive]
+#EXTINF:-1 tvg-id="Canal.11.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FCANAL11HD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",Canal 11 PT [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Canal%2011%20PT
 
-#EXTINF:-1 group-title="General Entertainment",CANAL 9 Denmark [tvnow]
+#EXTINF:-1 tvg-id="Canal.9.dk" tvg-logo="https://s.c.dk/tvlab/tvicons/prdcanal-9_1759319590_logo_large.png" group-title="General Entertainment",CANAL 9 Denmark [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/805.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Canal5 MX [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/936.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Cartoon Network [tvnow]
+#EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/e2bf749c8a24e1eaa64a5ab5e9541c20e5300e6b9562080427020d58477b0cd0-256.webp" group-title="General Entertainment",Cartoon Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/339.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",CBC CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/832.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",CBS US [cdnlive]
+#EXTINF:-1 tvg-id="CBS.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6b/KYES-TV_2017_Logo.png" group-title="General Entertainment",CBS US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=CBS%20US
 
 #EXTINF:-1 group-title="General Entertainment",Channel 10 Israe [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/547.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Channel 12 Israel [tvnow]
+#EXTINF:-1 tvg-id="ערוץ.12.שידור.חי.il" group-title="General Entertainment",Channel 12 Israel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/549.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Channel 13 Israel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/551.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Channel 4 FHD UK [cdnlive]
+#EXTINF:-1 tvg-id="Channel.4.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4075.png" group-title="General Entertainment",Channel 4 FHD UK [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Channel%204%20FHD%20UK
 
-#EXTINF:-1 group-title="General Entertainment",Channel 4 FHD UK [tvnow]
+#EXTINF:-1 tvg-id="Channel.4.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4075.png" group-title="General Entertainment",Channel 4 FHD UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/354.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Channel 5 FHD UK [cdnlive]
+#EXTINF:-1 tvg-id="Channel.5.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4058.png" group-title="General Entertainment",Channel 5 FHD UK [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Channel%205%20FHD%20UK
 
-#EXTINF:-1 group-title="General Entertainment",Channel 5 FHD UK [tvnow]
+#EXTINF:-1 tvg-id="Channel.5.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4058.png" group-title="General Entertainment",Channel 5 FHD UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/355.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Citytv [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/831.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Cleo TV [tvnow]
+#EXTINF:-1 tvg-id="Cleo.TV.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s110289_ll_h15_aa.png?w=360&h=270" group-title="General Entertainment",Cleo TV [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/715.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",CMT USA [tvnow]
+#EXTINF:-1 tvg-id="CMT.us@East" tvg-logo="https://i.imgur.com/S7DOpdY.png" group-title="General Entertainment",CMT USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/647.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",CMTV Portugal [tvnow]
+#EXTINF:-1 tvg-id="CMTV.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FCMTVHD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",CMTV Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/790.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",CNBC US [cdnlive]
+#EXTINF:-1 tvg-id="CNBC.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/CNBC_2025.svg" group-title="General Entertainment",CNBC US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=CNBC%20US
 
-#EXTINF:-1 group-title="General Entertainment",CNBC USA [tvnow]
+#EXTINF:-1 tvg-id="CNBC.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bc/CNBC_2025.svg" group-title="General Entertainment",CNBC USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/309.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Comet USA [tvnow]
+#EXTINF:-1 tvg-id="Comet.us2" tvg-logo="http://dtil.tmsimg.com/assets/s97051_ll_h15_ab.png?w=360&h=270" group-title="General Entertainment",Comet USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/696.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Cooking Channel USA [tvnow]
+#EXTINF:-1 tvg-id="CookingChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png" group-title="General Entertainment",Cooking Channel USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/697.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Court TV USA [tvnow]
+#EXTINF:-1 tvg-id="CourtTV.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/2afd9e79addd9527ecfd3aa8ebfd8123a12a8db64bb57fd6b97ff310b833c009-256.webp" group-title="General Entertainment",Court TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/281.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",COZI TV USA [tvnow]
+#EXTINF:-1 tvg-id="COZI.TV.us2" tvg-logo="http://dtil.tmsimg.com/assets/s78851_ll_h15_ab.png?w=360&h=270" group-title="General Entertainment",COZI TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/748.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",CP24 HD CA [cdnlive]
+#EXTINF:-1 tvg-id="Cable.Pulse.24.(CP24).HD.ca2" tvg-logo="http://dtil.tmsimg.com/assets/s94289_ll_h15_aa.png?w=360&h=270" group-title="General Entertainment",CP24 HD CA [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=CP24%20HD%20CA
 
 #EXTINF:-1 group-title="General Entertainment",CTV 2 Canada [tvnow]
@@ -665,13 +665,13 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/838.m3u8
 #EXTINF:-1 group-title="General Entertainment",CTV Canada [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/602.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Cuatro Spain [tvnow]
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/496-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/496-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/496-square.jpg" alt="Cuatro" group-title="General Entertainment",Cuatro Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/535.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",CW Philly [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/866.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Dave [tvnow]
+#EXTINF:-1 tvg-id="U.and.Dave.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3809.png" group-title="General Entertainment",Dave [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/348.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Discovery Family [tvnow]
@@ -686,22 +686,22 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/661.m3u8
 #EXTINF:-1 group-title="General Entertainment",Discovery Velocity CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/285.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Disney Channel [tvnow]
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="General Entertainment",Disney Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/312.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Disney Channel US [cdnlive]
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="General Entertainment",Disney Channel US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Disney%20Channel%20US
 
 #EXTINF:-1 group-title="General Entertainment",Disney JR [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/652.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Disney XD [tvnow]
+#EXTINF:-1 tvg-id="DisneyXD.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="General Entertainment",Disney XD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/314.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",DR1 Denmark [tvnow]
+#EXTINF:-1 tvg-id="DR1.dk" tvg-logo="https://s.c.dk/tvlab/tvicons/prddr1_1577861013_logo_large.png" group-title="General Entertainment",DR1 Denmark [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/801.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",DR2 Denmark [tvnow]
+#EXTINF:-1 tvg-id="DR2.dk" tvg-logo="https://s.c.dk/tvlab/tvicons/prddr2_1577861274_logo_large.png" group-title="General Entertainment",DR2 Denmark [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/802.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",DSTV kykNET & kie [tvnow]
@@ -710,25 +710,25 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/828.m3u8
 #EXTINF:-1 group-title="General Entertainment",DSTV M-Net [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/827.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Dubai Racing 2 UAE [tvnow]
+#EXTINF:-1 tvg-id="Dubai.Racing.2.ae" tvg-logo="https://dmi-vod-prod.akamaized.net/images/channels_transparent/Racing_2_1280x720.png" group-title="General Entertainment",Dubai Racing 2 UAE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/608.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",E! Entertainment Television [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/315.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",E4 Channel [tvnow]
+#EXTINF:-1 tvg-id="E4.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4076.png" group-title="General Entertainment",E4 Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/363.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Fashion TV [tvnow]
+#EXTINF:-1 tvg-id="FashionTV.HD.cz" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/FashionTV.png" group-title="General Entertainment",Fashion TV [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/744.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",FETV - Family Entertainment Television [tvnow]
+#EXTINF:-1 tvg-id="Family.Entertainment.Television.us2" tvg-logo="http://dtil.tmsimg.com/assets/s73413_ll_h15_ab.png?w=360&h=270" group-title="General Entertainment",FETV - Family Entertainment Television [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/751.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Film4 UK [tvnow]
+#EXTINF:-1 tvg-id="Film4.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4044.png" group-title="General Entertainment",Film4 UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/688.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",FilmBox Premium Poland [tvnow]
+#EXTINF:-1 tvg-id="FilmBox.Premium.HD.pl" group-title="General Entertainment",FilmBox Premium Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/568.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",FOX HD Bulgaria [tvnow]
@@ -737,112 +737,112 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/483.m3u8
 #EXTINF:-1 group-title="General Entertainment",Fox Business [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/297.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Fox Cricket [tvnow]
+#EXTINF:-1 tvg-id="FoxCricket.au" tvg-logo="https://imageresizer.static9.net.au/ZBlboryJcpnqlF27MTWO5M9Hju0=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F61%2F42%2F62%2F12%2F2%2F614262122.png" group-title="General Entertainment",Fox Cricket [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/369.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Fox Deportes HD US [cdnlive]
+#EXTINF:-1 tvg-id="Fox.Deportes.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s15377_ll_h15_ab.png?w=360&h=270" group-title="General Entertainment",Fox Deportes HD US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Fox%20Deportes%20HD%20US
 
-#EXTINF:-1 group-title="General Entertainment",Fox Weather Channel [tvnow]
+#EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/0bb8ccdaa5d985fa30986eecf930e893babbb8a4d11df9895a9cb9646975209f-256.webp" group-title="General Entertainment",Fox Weather Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/775.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",France 2 [tvnow]
+#EXTINF:-1 tvg-id="France.2.fr" group-title="General Entertainment",France 2 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/950.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",France 3 [tvnow]
+#EXTINF:-1 tvg-id="France.3.fr" group-title="General Entertainment",France 3 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/951.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",France 4 [tvnow]
+#EXTINF:-1 tvg-id="France.4.fr" group-title="General Entertainment",France 4 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/952.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",FUSE TV USA [tvnow]
+#EXTINF:-1 tvg-id="Fuse.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Fuse_Black_Logo_2017.png" group-title="General Entertainment",FUSE TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/279.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",FX Movie Channel [tvnow]
+#EXTINF:-1 tvg-id="FXMovieChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/FX_Movies_logo.svg/960px-FX_Movies_logo.svg.png" group-title="General Entertainment",FX Movie Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/381.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",FX USA [tvnow]
+#EXTINF:-1 tvg-id="FX.us@East" tvg-logo="https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9093579/138c80c6dc73af87744353ee32f2fd18/284x160-Q75_138c80c6dc73af87744353ee32f2fd18.png" group-title="General Entertainment",FX USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/317.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Galavisi贸n USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/743.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Game Show Network [tvnow]
+#EXTINF:-1 tvg-id="GameShowNetwork.us@East" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/f82fc49ab07085500affda5d83588d92135e57387fd86ed9b19644f7f710aeab-256.webp" group-title="General Entertainment",Game Show Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/319.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Global CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/836.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",GOL PLAY Spain [tvnow]
+#EXTINF:-1 tvg-id="GOL.PLAY.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/logo-gol-play-897-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/logo-gol-play-897-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/logo-gol-play-897-square.jpg" alt="GOL PLAY" group-title="General Entertainment",GOL PLAY Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/530.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Gold UK [tvnow]
+#EXTINF:-1 tvg-id="U.and.Gold.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb2903.png" group-title="General Entertainment",Gold UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/687.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Great American Family Channel (GAC) [tvnow]
+#EXTINF:-1 tvg-id="GreatAmericanFamily.us@SD" tvg-logo="https://i.imgur.com/TzvnHDn.png" group-title="General Entertainment",Great American Family Channel (GAC) [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/699.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Grit Channel [tvnow]
+#EXTINF:-1 tvg-id="Grit.us2" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002FEPV8.png?w=360&h=270" group-title="General Entertainment",Grit Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/752.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Hallmark Movies & Mysterie [tvnow]
+#EXTINF:-1 tvg-id="HallmarkMoviesMysteries.us@East" tvg-logo="https://i.imgur.com/GPRGA9C.png" group-title="General Entertainment",Hallmark Movies & Mysterie [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/296.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",HBO Family USA [tvnow]
+#EXTINF:-1 tvg-id="HBOFamily.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="General Entertainment",HBO Family USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/691.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",HBO Poland [tvnow]
+#EXTINF:-1 tvg-id="HBO.HD.pl" group-title="General Entertainment",HBO Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/569.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",HBO Signature USA [tvnow]
+#EXTINF:-1 tvg-id="HBOSignature.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/HBO_Signature_%282014%29.svg/960px-HBO_Signature_%282014%29.svg.png" group-title="General Entertainment",HBO Signature USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/693.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",HBO USA [tvnow]
+#EXTINF:-1 tvg-id="HBO.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="General Entertainment",HBO USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/321.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",HBO Zone USA [tvnow]
+#EXTINF:-1 tvg-id="HBOZone.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/HBO_Zone_%282014%29.svg/960px-HBO_Zone_%282014%29.svg.png" group-title="General Entertainment",HBO Zone USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/694.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",HBO2 USA [tvnow]
+#EXTINF:-1 tvg-id="HBO2.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HBO_2_%282014%29.svg/960px-HBO_2_%282014%29.svg.png" group-title="General Entertainment",HBO2 USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/689.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Heroes & Icons (H&I) USA [tvnow]
+#EXTINF:-1 tvg-id="Heroes.and.Icons.Network.SD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s110477_ll_h15_aa.png?w=360&h=270" group-title="General Entertainment",Heroes & Icons (H&I) USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/282.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",HGTV [tvnow]
+#EXTINF:-1 tvg-id="HGTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="General Entertainment",HGTV [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/382.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",History USA [tvnow]
+#EXTINF:-1 tvg-id="History.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="General Entertainment",History USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/322.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",HOT3 Israel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/553.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",IFC TV USA [tvnow]
+#EXTINF:-1 tvg-id="IFC.us@East" tvg-logo="https://i.imgur.com/bQdkyF9.png" group-title="General Entertainment",IFC TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/656.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",ION USA [tvnow]
+#EXTINF:-1 tvg-id="ION.Television.HD.us2" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/f989fe21092e6bf481c29feb858ebe42dbb4672a2014efb460842d69981ce472.png" group-title="General Entertainment",ION USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/325.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Italia 1 Italy [tvnow]
+#EXTINF:-1 tvg-id="Italia.1.it" tvg-logo="https://static2.mediasetplay.mediaset.it/Mediaset_Italia_Production_-_Main/i1.png" group-title="General Entertainment",Italia 1 Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/854.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",ITV Quiz [tvnow]
+#EXTINF:-1 tvg-id="ITV.Quiz.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3026.png" group-title="General Entertainment",ITV Quiz [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/876.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Kabel Eins (Kabel 1) DE [tvnow]
+#EXTINF:-1 tvg-id="kabel.eins.de" group-title="General Entertainment",Kabel Eins (Kabel 1) DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/731.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Kanal 1 Xtra Slovakia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/13.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Kanal 5 Denmark [tvnow]
+#EXTINF:-1 tvg-id="Kanal.5.dk" tvg-logo="https://s.c.dk/tvlab/tvicons/prdkanal-5_1716296805_logo_large.png" group-title="General Entertainment",Kanal 5 Denmark [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/804.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Kanal D Turkey [tvnow]
+#EXTINF:-1 tvg-id="KANAL.D.HD.tr" group-title="General Entertainment",Kanal D Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/1001.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",La Sexta Spain [tvnow]
+#EXTINF:-1 tvg-id="laSexta.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/510-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/510-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/510-square.jpg" alt="laSexta" group-title="General Entertainment",La Sexta Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/534.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",LA7d HD+ Italy [tvnow]
@@ -851,58 +851,58 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/856.m3u8
 #EXTINF:-1 group-title="General Entertainment",LaLigaTV UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/276.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Law & Crime Network [tvnow]
+#EXTINF:-1 tvg-id="LawCrime.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/bd89f7ac870c7138587e9f7fbc2d2169a1768d0a0fbaa72725e13cb86ee6f502-256.webp" group-title="General Entertainment",Law & Crime Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/278.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",LCI France [tvnow]
+#EXTINF:-1 tvg-id="LCI.fr@SD" tvg-logo="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" group-title="General Entertainment",LCI France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/962.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Lifetime Network [tvnow]
+#EXTINF:-1 tvg-id="Lifetime.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="General Entertainment",Lifetime Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/326.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Logo TV USA [tvnow]
+#EXTINF:-1 tvg-id="Logo.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Logo_TV_2015.svg/500px-Logo_TV_2015.svg.png" group-title="General Entertainment",Logo TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/849.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",M+ Baloncesto Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/25.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",M6 France [tvnow]
+#EXTINF:-1 tvg-id="M6.fr" tvg-logo="https://assets-bundle.6cloud.fr/m6/15/svg-sprite/marginless.svg#M6" group-title="General Entertainment",M6 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/470.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Magnolia Network [tvnow]
+#EXTINF:-1 tvg-id="MagnoliaNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Magnolia_Network.svg/960px-Magnolia_Network.svg.png" group-title="General Entertainment",Magnolia Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/299.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MASN USA [tvnow]
+#EXTINF:-1 tvg-id="MASN.-.Mid.Atlantic.Sports.Network.us2" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002QC97N.png?w=360&h=270" group-title="General Entertainment",MASN USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/829.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Match Football 1 Russia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/136.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MDR DE [tvnow]
+#EXTINF:-1 tvg-id="MDR.de" group-title="General Entertainment",MDR DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/733.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",METV USA [tvnow]
+#EXTINF:-1 tvg-id="Me.TV.Network.us2" tvg-logo="http://dtil.tmsimg.com/assets/s70436_ll_h15_ac.png?w=360&h=270" group-title="General Entertainment",METV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/662.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MGM+ USA / Epix [tvnow]
+#EXTINF:-1 tvg-id="MGMHD.us@SD" tvg-logo="https://i.imgur.com/FRbtrxo.png" group-title="General Entertainment",MGM+ USA / Epix [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/791.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Motowizja Poland [tvnow]
+#EXTINF:-1 tvg-id="Motowizja.HD.pl" group-title="General Entertainment",Motowizja Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/563.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MTV Denmark [tvnow]
+#EXTINF:-1 tvg-id="MTV.dk" group-title="General Entertainment",MTV Denmark [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/806.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MTV Poland [tvnow]
+#EXTINF:-1 tvg-id="MTV.Polska.HD.pl" group-title="General Entertainment",MTV Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/990.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MTV UK [tvnow]
+#EXTINF:-1 tvg-id="MTV.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3831.png" group-title="General Entertainment",MTV UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/367.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Mundotoro TV Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/749.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",MUTV UK [tvnow]
+#EXTINF:-1 tvg-id="MUTV.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1003.png" group-title="General Entertainment",MUTV UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/377.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",MY9TV USA [tvnow]
@@ -917,61 +917,61 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/328.m3u8
 #EXTINF:-1 group-title="General Entertainment",NBC10 Philadelphia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/277.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",NDR DE [tvnow]
+#EXTINF:-1 tvg-id="NDR.de" group-title="General Entertainment",NDR DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/736.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Newsmax USA [tvnow]
+#EXTINF:-1 tvg-id="NewsmaxTV.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/40fef2b5cd8a6e345c53b3e534b1e76aaa8b87259fc1e373f0966d5534bbc6db-256.webp" group-title="General Entertainment",Newsmax USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/613.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",NewsNation USA [tvnow]
+#EXTINF:-1 tvg-id="NewsNation.us@SD" tvg-logo="https://thehill.com/wp-content/uploads/sites/2/2025/08/NN-Stacked-Logo_Blue_1400x787.png" group-title="General Entertainment",NewsNation USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/292.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",NFL RedZone [tvnow]
+#EXTINF:-1 tvg-id="NFL.RedZone.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s65025_ll_h9_aa.png?w=360&h=270" group-title="General Entertainment",NFL RedZone [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/667.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",NICK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/330.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",NICK JR [tvnow]
+#EXTINF:-1 tvg-id="NickJr.us@East" tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="General Entertainment",NICK JR [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/329.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Nicktoons [tvnow]
+#EXTINF:-1 tvg-id="Nicktoons.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg" group-title="General Entertainment",Nicktoons [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/649.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Noovo CA [tvnow]
+#EXTINF:-1 tvg-id="Noovo.ca2" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s15696_h15_ac.png" group-title="General Entertainment",Noovo CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/835.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Nova TV Bulgaria [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/480.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Oprah Winfrey Network (OWN) [tvnow]
+#EXTINF:-1 tvg-id="Oprah.Winfrey.Network.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s70388_ll_h15_aa.png?w=360&h=270" group-title="General Entertainment",Oprah Winfrey Network (OWN) [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/331.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Outdoor Channel USA [tvnow]
+#EXTINF:-1 tvg-id="OutdoorChannel.us@SD" tvg-logo="https://i.imgur.com/Kh4MWaY.png" group-title="General Entertainment",Outdoor Channel USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/848.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Oxygen True Crime [tvnow]
+#EXTINF:-1 tvg-id="Oxygen.True.Crime.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s70522_ll_h15_ac.png?w=360&h=270" group-title="General Entertainment",Oxygen True Crime [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/332.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Paramount Network [tvnow]
+#EXTINF:-1 tvg-id="ParamountNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" group-title="General Entertainment",Paramount Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/334.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",PDC TV [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/43.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",POP TV USA [tvnow]
+#EXTINF:-1 tvg-id="Pop.us@East" tvg-logo="https://i.imgur.com/XySNnh0.png" group-title="General Entertainment",POP TV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/653.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Porto Canal Portugal [tvnow]
+#EXTINF:-1 tvg-id="Porto.Canal.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FPORTOHD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",Porto Canal Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/718.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Premier Brasil [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/88.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",ProSieben (PRO7) DE [tvnow]
+#EXTINF:-1 tvg-id="ProSieben.de" group-title="General Entertainment",ProSieben (PRO7) DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/730.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Racing TV UK [tvnow]
+#EXTINF:-1 tvg-id="Racing.TV.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb5272.png" group-title="General Entertainment",Racing TV UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/555.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Rai 1 Italy [tvnow]
@@ -980,16 +980,16 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/850.m3u8
 #EXTINF:-1 group-title="General Entertainment",Rai 2 Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/851.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Rai Premium Italy [tvnow]
+#EXTINF:-1 tvg-id="RaiPremium.it" group-title="General Entertainment",Rai Premium Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/858.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Rally Tv [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/607.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Reelz Channel [tvnow]
+#EXTINF:-1 tvg-id="Reelz.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png" group-title="General Entertainment",Reelz Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/293.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Ring Bulgaria [tvnow]
+#EXTINF:-1 tvg-id="RING.BG.bg" tvg-logo="https://tv.boxbg.net/img/logos/18.jpg" group-title="General Entertainment",Ring Bulgaria [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/471.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",RTE 1 [tvnow]
@@ -998,52 +998,52 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/364.m3u8
 #EXTINF:-1 group-title="General Entertainment",RTE 2 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/365.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",RTL7 Netherland [tvnow]
+#EXTINF:-1 tvg-id="RTL.7.nl" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000007_019181/channelLogo?type=channel" group-title="General Entertainment",RTL7 Netherland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/390.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",RTP 2 Portugal [tvnow]
+#EXTINF:-1 tvg-id="RTP.2.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FRTP2HD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",RTP 2 Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/720.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",RTP 3 Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/721.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",S4C UK [tvnow]
+#EXTINF:-1 tvg-id="S4C.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb2296.png" group-title="General Entertainment",S4C UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/670.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",SAT.1 DE [tvnow]
+#EXTINF:-1 tvg-id="SAT.1.de" group-title="General Entertainment",SAT.1 DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/729.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",SBS6 NL [tvnow]
+#EXTINF:-1 tvg-id="SBS6.nl" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000006_019130/channelLogo?type=channel" group-title="General Entertainment",SBS6 NL [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/883.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Science Channel [tvnow]
+#EXTINF:-1 tvg-id="Science.us@East" tvg-logo="https://i.imgur.com/jVwWHP1.png" group-title="General Entertainment",Science Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/294.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",SEE Denmark [tvnow]
+#EXTINF:-1 tvg-id="See.dk" group-title="General Entertainment",SEE Denmark [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/811.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Showtime Family Zone (SHO Family Zone) USA [tvnow]
+#EXTINF:-1 tvg-id="ShowtimeFamilyZone.us@East" tvg-logo="https://i.imgur.com/qwJUawJ.png" group-title="General Entertainment",Showtime Family Zone (SHO Family Zone) USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/795.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Showtime Next (SHO Next) USA [tvnow]
+#EXTINF:-1 tvg-id="ShowtimeNext.us@East" tvg-logo="https://i.imgur.com/1Ak2MX2.png" group-title="General Entertainment",Showtime Next (SHO Next) USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/796.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Showtime Showcase USA [tvnow]
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" tvg-logo="https://i.imgur.com/CLyGvZZ.png" group-title="General Entertainment",Showtime Showcase USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/793.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Showtime USA [tvnow]
+#EXTINF:-1 tvg-id="Showtime.us@East" tvg-logo="https://i.imgur.com/Or0LKsu.png" group-title="General Entertainment",Showtime USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/333.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Showtime Women USA [tvnow]
+#EXTINF:-1 tvg-id="ShowtimeWomen.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Showtime_Women.svg/960px-Showtime_Women.svg.png" group-title="General Entertainment",Showtime Women USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/797.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",SIC Portugal [tvnow]
+#EXTINF:-1 tvg-id="SIC.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FSICHD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",SIC Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/722.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sixx DE [tvnow]
+#EXTINF:-1 tvg-id="sixx.de" group-title="General Entertainment",Sixx DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/732.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sky Arts UK [tvnow]
+#EXTINF:-1 tvg-id="Sky.Arts.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4063.png" group-title="General Entertainment",Sky Arts UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/683.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Sky Atlantic [tvnow]
@@ -1061,58 +1061,58 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/873.m3u8
 #EXTINF:-1 group-title="General Entertainment",Sky Calcio 4 (254) Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/874.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sky Crime [tvnow]
+#EXTINF:-1 tvg-id="Sky.Crime.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1212.png" group-title="General Entertainment",Sky Crime [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/685.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sky History [tvnow]
+#EXTINF:-1 tvg-id="Sky.HistoryHD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4086.png" group-title="General Entertainment",Sky History [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/686.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sky Serie Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Serie.it" tvg-logo="https://guidatv.sky.it/logo/684skyserie_Light_Fit.png?checksum=9fa612b4-52c6-4a22-9c98-40495a42475b?tr=n-logo_80" group-title="General Entertainment",Sky Serie Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/880.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sky UNO Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Uno.it" tvg-logo="https://guidatv.sky.it/logo/477skyuno_Light_Fit.png?checksum=cd37fd56-01f7-443e-a62d-ff99bf4c1b1c?tr=n-logo_80" group-title="General Entertainment",Sky UNO Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/881.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sky Witness HD [tvnow]
+#EXTINF:-1 tvg-id="Sky.Witness.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4066.png" group-title="General Entertainment",Sky Witness HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/361.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Smithsonian Channel [tvnow]
+#EXTINF:-1 tvg-id="SmithsonianChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/SmithsonianChannellogo.png/960px-SmithsonianChannellogo.png" group-title="General Entertainment",Smithsonian Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/603.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Space City Home Network [tvnow]
+#EXTINF:-1 tvg-id="Space.City.Home.Network.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s77744_ll_h15_ac.png?w=360&h=270" group-title="General Entertainment",Space City Home Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/921.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",SR Fernsehen DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/739.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Star TV Turkey [tvnow]
+#EXTINF:-1 tvg-id="STAR.TV.HD.tr" group-title="General Entertainment",Star TV Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/1004.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz [tvnow]
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="General Entertainment",Starz [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/335.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Cinema [tvnow]
+#EXTINF:-1 tvg-id="StarzCinema.us@East" tvg-logo="https://i.imgur.com/ghzzKoT.png" group-title="General Entertainment",Starz Cinema [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/970.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Edge [tvnow]
+#EXTINF:-1 tvg-id="StarzEdge.us@East" tvg-logo="https://i.imgur.com/MvH3Cz2.png" group-title="General Entertainment",Starz Edge [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/972.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Encore [tvnow]
+#EXTINF:-1 tvg-id="StarzEncore.us@East" tvg-logo="https://i.imgur.com/5ieoKO1.png" group-title="General Entertainment",Starz Encore [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/975.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Encore Action [tvnow]
+#EXTINF:-1 tvg-id="StarzEncoreAction.us@East" tvg-logo="https://i.imgur.com/wIf4X0i.png" group-title="General Entertainment",Starz Encore Action [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/976.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Encore Black [tvnow]
+#EXTINF:-1 tvg-id="StarzEncoreBlack.us@East" tvg-logo="https://i.imgur.com/nkQgShJ.png" group-title="General Entertainment",Starz Encore Black [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/977.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Encore Family [tvnow]
+#EXTINF:-1 tvg-id="StarzEncoreFamily.us@East" tvg-logo="https://i.imgur.com/B9Yfzdp.png" group-title="General Entertainment",Starz Encore Family [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/979.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Encore Suspense [tvnow]
+#EXTINF:-1 tvg-id="StarzEncoreSuspense.us@East" tvg-logo="https://i.imgur.com/BI4Ksr1.png" group-title="General Entertainment",Starz Encore Suspense [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/980.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Starz Encore Westerns [tvnow]
+#EXTINF:-1 tvg-id="StarzEncoreWesterns.us@East" tvg-logo="https://i.imgur.com/Eo6yLpN.png" group-title="General Entertainment",Starz Encore Westerns [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/981.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Starz In Black [tvnow]
@@ -1121,73 +1121,73 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/973.m3u8
 #EXTINF:-1 group-title="General Entertainment",StarzPlay CricLife 1 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/284.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Sundance TV [tvnow]
+#EXTINF:-1 tvg-id="SundanceTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png" group-title="General Entertainment",Sundance TV [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/658.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",SUPER RTL DE [tvnow]
+#EXTINF:-1 tvg-id="SUPER.RTL.de" group-title="General Entertainment",SUPER RTL DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/738.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",SWR DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/735.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",SYFY USA [tvnow]
+#EXTINF:-1 tvg-id="Syfy.us@East" group-title="General Entertainment",SYFY USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/373.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TBS USA [tvnow]
+#EXTINF:-1 tvg-id="TBS.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/960px-TBS_2020.svg.png" group-title="General Entertainment",TBS USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/336.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TCM USA [tvnow]
+#EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/3eeb404c052bd39209b6346f45ae6fe0c6b272a1844f20fc3d6312a31c1b02fe-256.webp" group-title="General Entertainment",TCM USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/644.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TeenNick [tvnow]
+#EXTINF:-1 tvg-id="TeenNick.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png" group-title="General Entertainment",TeenNick [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/650.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Telecinco Spain [tvnow]
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1-square.jpg" alt="Telecinco" group-title="General Entertainment",Telecinco Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/532.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Teledeporte Spain (TDP) [tvnow]
+#EXTINF:-1 tvg-id="Teledeporte.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/9-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/9-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/9-square.jpg" alt="Teledeporte" group-title="General Entertainment",Teledeporte Spain (TDP) [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/529.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Telemundo [tvnow]
+#EXTINF:-1 tvg-id="Telemundo.us@East" tvg-logo="https://www.mediamoves.com/wp-content/uploads/2012/11/Telemundo-logo-2012-e1358145354448.jpg" group-title="General Entertainment",Telemundo [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/131.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TF1 France [tvnow]
+#EXTINF:-1 tvg-id="TF1.fr" group-title="General Entertainment",TF1 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/469.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",The Food Network [tvnow]
+#EXTINF:-1 tvg-id="FoodNetwork.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="General Entertainment",The Food Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/384.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",The Hallmark Channel [tvnow]
+#EXTINF:-1 tvg-id="HallmarkChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Hallmark_Channel.svg/960px-Hallmark_Channel.svg.png" group-title="General Entertainment",The Hallmark Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/320.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",The Weather Channel [tvnow]
+#EXTINF:-1 tvg-id="TheWeatherChannel.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/b27454198f08b044cfc6f4ce11dfa7b32a5a6daa2895e5528f3b14add90be8db-256.webp" group-title="General Entertainment",The Weather Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/394.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TLC [tvnow]
+#EXTINF:-1 tvg-id="TLC.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="General Entertainment",TLC [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/337.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",TMC Channel USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/698.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TMC France [tvnow]
+#EXTINF:-1 tvg-id="TMC.fr" group-title="General Entertainment",TMC France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/955.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TNT Brasil [tvnow]
+#EXTINF:-1 tvg-id="TNT.br" group-title="General Entertainment",TNT Brasil [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/87.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Travel Channel [tvnow]
+#EXTINF:-1 tvg-id="TravelChannel.us@East" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="General Entertainment",Travel Channel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/340.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TruTV USA [tvnow]
+#EXTINF:-1 tvg-id="truTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png" group-title="General Entertainment",TruTV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/341.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TSN3 [tvnow]
+#EXTINF:-1 tvg-id="TSN.3.HD.ca2" tvg-logo="http://dtil.tmsimg.com/assets/s90119_ll_h15_aa.png?w=360&h=270" group-title="General Entertainment",TSN3 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/113.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TSN3 CA [tvnow]
+#EXTINF:-1 tvg-id="TSN.3.HD.ca2" tvg-logo="http://dtil.tmsimg.com/assets/s90119_ll_h15_aa.png?w=360&h=270" group-title="General Entertainment",TSN3 CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/113.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TV ONE USA [tvnow]
+#EXTINF:-1 tvg-id="tvOne.id@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/5c096fce256bc38cf407046008b7f1472fcea68bd15eaea663a6e859be797dd4-256.webp" group-title="General Entertainment",TV ONE USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/660.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",TV2 Bornholm Denmark [tvnow]
@@ -1205,28 +1205,28 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/747.m3u8
 #EXTINF:-1 group-title="General Entertainment",TV4 Motor [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/702.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TV8 Turkey [tvnow]
+#EXTINF:-1 tvg-id="TV8.HD.tr" group-title="General Entertainment",TV8 Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/1005.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",TVC Deportes MX [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/932.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TVE La 1 Spain [tvnow]
+#EXTINF:-1 tvg-id="La.1.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/3-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/3-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/3-square.jpg" alt="La 1" group-title="General Entertainment",TVE La 1 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/533.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",TVE La 2 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/536.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TVI Portugal [tvnow]
+#EXTINF:-1 tvg-id="TVI.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FTVIHD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",TVI Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/723.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TVI Reality Portugal [tvnow]
+#EXTINF:-1 tvg-id="TVI.Reality.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FTVIREALHD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="General Entertainment",TVI Reality Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/724.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TVLAND [tvnow]
+#EXTINF:-1 tvg-id="TVLand.us@East" tvg-logo="https://i.imgur.com/VNNS4mF.png" group-title="General Entertainment",TVLAND [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/342.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TVN HD Poland [tvnow]
+#EXTINF:-1 tvg-id="TVN.HD.pl" group-title="General Entertainment",TVN HD Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/565.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",TVN24 Poland [tvnow]
@@ -1235,7 +1235,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/444.m3u8
 #EXTINF:-1 group-title="General Entertainment",TVO CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/842.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",TVP INFO [tvnow]
+#EXTINF:-1 tvg-id="TVP.Info.HD.pl" group-title="General Entertainment",TVP INFO [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/452.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",TVP1 Poland [tvnow]
@@ -1244,28 +1244,28 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/560.m3u8
 #EXTINF:-1 group-title="General Entertainment",TVP2 Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/561.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Unimas [tvnow]
+#EXTINF:-1 tvg-id="UniMas.us2" tvg-logo="http://dtil.tmsimg.com/assets/s29058_ll_h15_ab.png?w=360&h=270" group-title="General Entertainment",Unimas [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/133.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Universal Kids USA [tvnow]
+#EXTINF:-1 tvg-id="UniversalKids.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Universal_Kids_2019_Logo.svg/960px-Universal_Kids_2019_Logo.svg.png" group-title="General Entertainment",Universal Kids USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/668.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",Univision [tvnow]
+#EXTINF:-1 tvg-id="Univision.us@East" tvg-logo="https://i.imgur.com/NpBJT6P.png" group-title="General Entertainment",Univision [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/132.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",VH1 USA [tvnow]
+#EXTINF:-1 tvg-id="VH1.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png" group-title="General Entertainment",VH1 USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/344.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",VTV+ Uruguay [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/391.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",W9 France [tvnow]
+#EXTINF:-1 tvg-id="W9.fr" tvg-logo="https://assets-bundle.6cloud.fr/m6/15/svg-sprite/marginless.svg#W9" group-title="General Entertainment",W9 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/959.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",WDR DE [tvnow]
+#EXTINF:-1 tvg-id="WDR.de" group-title="General Entertainment",WDR DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/734.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",WETV USA [tvnow]
+#EXTINF:-1 tvg-id="WeTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Wetv-july-2024-logo.svg/3840px-Wetv-july-2024-logo.svg.png" group-title="General Entertainment",WETV USA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/655.m3u8
 
 #EXTINF:-1 group-title="General Entertainment",Yes Movies Comedy Israel [tvnow]
@@ -1277,7 +1277,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/544.m3u8
 #EXTINF:-1 group-title="General Entertainment",Yes TV CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/837.m3u8
 
-#EXTINF:-1 group-title="General Entertainment",YTV CA [tvnow]
+#EXTINF:-1 tvg-id="YTV.HD.ca2" tvg-logo="http://dtil.tmsimg.com/assets/s70827_ll_h9_ab.png?w=360&h=270" group-title="General Entertainment",YTV CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/286.m3u8
 
 #EXTINF:-1 tvg-id="FIFAPlus.uk@UnitedStates" group-title="Other Sports",FIFA+ [direct]
@@ -1336,52 +1336,52 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/882.m3u8
 #EXTINF:-1 tvg-id="TRT.Spor.ch" group-title="Other Sports",TRT Spor Turkey [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/889.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 2 Cyprus [tvnow]
+#EXTINF:-1 tvg-id="Cytavision.Sports.2HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51532.png" group-title="Other Sports",Cytavision Sports 2 Cyprus [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/912.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 5 Cyprus [tvnow]
+#EXTINF:-1 tvg-id="Cytavision.Sports.5HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51535.png" group-title="Other Sports",Cytavision Sports 5 Cyprus [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/915.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 6 Cyprus [tvnow]
+#EXTINF:-1 tvg-id="Cytavision.Sports.6HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51536.png" group-title="Other Sports",Cytavision Sports 6 Cyprus [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/916.m3u8
 
 #EXTINF:-1 tvg-id="ČT.sport.cz" group-title="Other Sports",ČT Sport CZ [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/1033.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Altitude Sports HD US [cdnlive]
+#EXTINF:-1 tvg-id="Altitude.Sports.us2" tvg-logo="http://dtil.tmsimg.com/assets/s44263_ll_h15_ab.png?w=360&h=270" group-title="Other Sports",Altitude Sports HD US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Altitude%20Sports%20HD%20US
 
-#EXTINF:-1 group-title="Other Sports",Chicago Sports Network CHSN US [cdnlive]
+#EXTINF:-1 tvg-id="CHSN.Chicago.Sports.Network.us2" tvg-logo="http://dtil.tmsimg.com/assets/s166708_ll_h15_aa.png?w=360&h=270" group-title="Other Sports",Chicago Sports Network CHSN US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Chicago%20Sports%20Network%20CHSN%20US
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 1 HD CY [cdnlive]
+#EXTINF:-1 tvg-id="Cytavision.Sports.1HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51531.png" group-title="Other Sports",Cytavision Sports 1 HD CY [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cytavision%20Sports%201%20HD%20CY
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 1 Cyprus [tvnow]
+#EXTINF:-1 tvg-id="Cytavision.Sports.1HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51531.png" group-title="Other Sports",Cytavision Sports 1 Cyprus [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/911.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 2 HD CY [cdnlive]
+#EXTINF:-1 tvg-id="Cytavision.Sports.2HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51532.png" group-title="Other Sports",Cytavision Sports 2 HD CY [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cytavision%20Sports%202%20HD%20CY
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 3 HD CY [cdnlive]
+#EXTINF:-1 tvg-id="Cytavision.Sports.3HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51533.png" group-title="Other Sports",Cytavision Sports 3 HD CY [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cytavision%20Sports%203%20HD%20CY
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 4 HD CY [cdnlive]
+#EXTINF:-1 tvg-id="Cytavision.Sports.4HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51534.png" group-title="Other Sports",Cytavision Sports 4 HD CY [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cytavision%20Sports%204%20HD%20CY
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 4 Cyprus [tvnow]
+#EXTINF:-1 tvg-id="Cytavision.Sports.4HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51534.png" group-title="Other Sports",Cytavision Sports 4 Cyprus [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/914.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 5 HD CY [cdnlive]
+#EXTINF:-1 tvg-id="Cytavision.Sports.5HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51535.png" group-title="Other Sports",Cytavision Sports 5 HD CY [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cytavision%20Sports%205%20HD%20CY
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 6 HD CY [cdnlive]
+#EXTINF:-1 tvg-id="Cytavision.Sports.6HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51536.png" group-title="Other Sports",Cytavision Sports 6 HD CY [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cytavision%20Sports%206%20HD%20CY
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 7 HD CY [cdnlive]
+#EXTINF:-1 tvg-id="Cytavision.Sports.7HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51537.png" group-title="Other Sports",Cytavision Sports 7 HD CY [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cytavision%20Sports%207%20HD%20CY
 
-#EXTINF:-1 group-title="Other Sports",Cytavision Sports 7 Cyprus [tvnow]
+#EXTINF:-1 tvg-id="Cytavision.Sports.7HD.cy" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51537.png" group-title="Other Sports",Cytavision Sports 7 Cyprus [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/917.m3u8
 
 #EXTINF:-1 group-title="Other Sports",FanDuel Sports Network Midwest [tvnow]
@@ -1411,10 +1411,10 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/906.m3u8
 #EXTINF:-1 group-title="Other Sports",FanDuel Sports Network Wisconsin [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/907.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Magenta Sport 1 HD [tvnow]
+#EXTINF:-1 tvg-id="Magenta.Sport.1.gr" group-title="Other Sports",Magenta Sport 1 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/622.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Magenta Sport 2 HD [tvnow]
+#EXTINF:-1 tvg-id="Magenta.Sport.2.gr" group-title="Other Sports",Magenta Sport 2 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/623.m3u8
 
 #EXTINF:-1 group-title="Other Sports",Magenta Sport 301 [tvnow]
@@ -1423,25 +1423,25 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/12.m3u8
 #EXTINF:-1 group-title="Other Sports",Magenta Sport 309 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/11.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Magenta Sport 4 HD [tvnow]
+#EXTINF:-1 tvg-id="Magenta.Sport.4.gr" group-title="Other Sports",Magenta Sport 4 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/625.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Magenta Sport 6 HD [tvnow]
+#EXTINF:-1 tvg-id="Magenta.Sport.6.gr" tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/magenta_sport6_normal.png" group-title="Other Sports",Magenta Sport 6 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/627.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Magenta Sport 7 HD [tvnow]
+#EXTINF:-1 tvg-id="Magenta.Sport.7.gr" tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/magenta_sport7_normal.png" group-title="Other Sports",Magenta Sport 7 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/628.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Magenta Sport 8 HD [tvnow]
+#EXTINF:-1 tvg-id="Magenta.Sport.8.gr" tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/magenta_sport8_normal.png" group-title="Other Sports",Magenta Sport 8 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/629.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Magenta Sport 9 HD [tvnow]
+#EXTINF:-1 tvg-id="Magenta.Sport.9.gr" tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/magenta_sport9_normal.png" group-title="Other Sports",Magenta Sport 9 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/630.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Marquee Sports Network [tvnow]
+#EXTINF:-1 tvg-id="Marquee.Sports.Network.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s113768_ll_h15_aa.png?w=360&h=270" group-title="Other Sports",Marquee Sports Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/770.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Monumental Sports Network [tvnow]
+#EXTINF:-1 tvg-id="Monumental.Sports.Network.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s32537_ll_h15_ad.png?w=360&h=270" group-title="Other Sports",Monumental Sports Network [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/778.m3u8
 
 #EXTINF:-1 group-title="Other Sports",Premier Sports Ireland 2 [tvnow]
@@ -1450,19 +1450,19 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/799.m3u8
 #EXTINF:-1 group-title="Other Sports",Sport 1 Baltic [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/164.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Sport TV3 Portugal [tvnow]
+#EXTINF:-1 tvg-id="SPORT.TV3.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FSPTV_3HD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="Other Sports",Sport TV3 Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/454.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Sport TV5 Portugal [tvnow]
+#EXTINF:-1 tvg-id="SPORT.TV5.HD.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FSPTV_5HD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="Other Sports",Sport TV5 Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/290.m3u8
 
 #EXTINF:-1 group-title="Other Sports",Sport TV6 Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/291.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Sport1 Germany [tvnow]
+#EXTINF:-1 tvg-id="SPORT1.de" group-title="Other Sports",Sport1 Germany [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/641.m3u8
 
-#EXTINF:-1 group-title="Other Sports",Sportdigital1+ Germany [tvnow]
+#EXTINF:-1 tvg-id="SportDigital1+.de" group-title="Other Sports",Sportdigital1+ Germany [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/640.m3u8
 
 #EXTINF:-1 group-title="Other Sports",Ten Sports PK [tvnow]
@@ -1513,25 +1513,25 @@ http://23.237.104.106:8080/USA_HLN/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1
 http://23.237.104.106:8080/USA_OAN/index.m3u8
 
-#EXTINF:-1 group-title="News & General",BBC America (BBCA) [tvnow]
+#EXTINF:-1 tvg-id="BBCAmerica.us@East" tvg-logo="https://i.imgur.com/pTiiPz0.png" group-title="News & General",BBC America (BBCA) [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/305.m3u8
 
-#EXTINF:-1 group-title="News & General",BBC America US [cdnlive]
+#EXTINF:-1 tvg-id="BBCAmerica.us@East" tvg-logo="https://i.imgur.com/pTiiPz0.png" group-title="News & General",BBC America US [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=BBC%20America%20US
 
-#EXTINF:-1 group-title="News & General",BBC News Channel HD [tvnow]
+#EXTINF:-1 tvg-id="BBC.News.HD.my" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/366_144.png" group-title="News & General",BBC News Channel HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/349.m3u8
 
-#EXTINF:-1 group-title="News & General",Fox News [tvnow]
+#EXTINF:-1 tvg-id="FoxNewsChannel.us@SD" tvg-logo="https://bjdbfgobpwkangietxcj.supabase.co/storage/v1/object/public/channel-logos/202d6fd18841d93eb906a3354d7e022e6200cc60a3ec747393ca01a050334e64-256.webp" group-title="News & General",Fox News [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/347.m3u8
 
 #EXTINF:-1 group-title="News & General",Headline News [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/323.m3u8
 
-#EXTINF:-1 group-title="News & General",MSNBC [tvnow]
+#EXTINF:-1 tvg-id="MSNBC.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7f/MSNBC_2023.svg" group-title="News & General",MSNBC [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/327.m3u8
 
-#EXTINF:-1 group-title="News & General",Sky NEWS UK [tvnow]
+#EXTINF:-1 tvg-id="Sky.News.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4050.png" group-title="News & General",Sky NEWS UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/695.m3u8
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" group-title="US Regional Sports",Yes Network [direct]
@@ -1653,7 +1653,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/592.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.6.nz" group-title="Sky Sports International",Sky Sport 6 NZ [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/593.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Sports Golf DE [tvnow]
+#EXTINF:-1 tvg-id="Sky.Sport.Golf.de" group-title="Sky Sports International",Sky Sports Golf DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/785.m3u8
 
 #EXTINF:-1 tvg-id="Sky.Sport.Tennis.de" group-title="Sky Sports International",Sky Sports Tennis Germany [tvnow]
@@ -1674,22 +1674,22 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/677.m3u8
 #EXTINF:-1 group-title="Sky Sports International",Sky Cinema Animation UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/675.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Collection Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Collection.it" tvg-logo="https://guidatv.sky.it/logo/204skycinemacollection_Light_Fit.png?checksum=722bd48e-0c75-456a-9222-8d26e65bfde9?tr=n-logo_80" group-title="Sky Sports International",Sky Cinema Collection Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/859.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Comedy Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Comedy.it" tvg-logo="https://guidatv.sky.it/logo/30skycinemacomedy_Light_Fit.png?checksum=a34e113d-5437-4753-b036-5969ea84dfe0?tr=n-logo_80" group-title="Sky Sports International",Sky Cinema Comedy Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/862.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Comedy UK [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Comedy.uk" tvg-logo="https://tv.assets.pressassociation.io/46d7f00e-3781-5a71-b01d-2585e824852e.png" group-title="Sky Sports International",Sky Cinema Comedy UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/678.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Drama Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Drama.it" tvg-logo="https://guidatv.sky.it/logo/769skycinemadrama_Light_Fit.png?checksum=2fc851a5-dcfd-4c55-b42e-60e0ea35642c?tr=n-logo_80" group-title="Sky Sports International",Sky Cinema Drama Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/867.m3u8
 
 #EXTINF:-1 group-title="Sky Sports International",Sky Cinema Drama UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/680.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Family Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Family.it" tvg-logo="https://guidatv.sky.it/logo/255skycinemafamily_Light_Fit.png?checksum=d1656464-20a9-4f0e-b7f9-49f01c1beea7?tr=n-logo_80" group-title="Sky Sports International",Sky Cinema Family Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/865.m3u8
 
 #EXTINF:-1 group-title="Sky Sports International",Sky Cinema Family UK [tvnow]
@@ -1698,28 +1698,28 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/676.m3u8
 #EXTINF:-1 group-title="Sky Sports International",Sky Cinema Greats UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/674.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Hits UK [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Hits.HD.uk" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/1be50627-1688-54a7-a314-dc256342c67a/logo.png" group-title="Sky Sports International",Sky Cinema Hits UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/673.m3u8
 
 #EXTINF:-1 group-title="Sky Sports International",Sky Cinema Premiere UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/671.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Romance Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Romance.it" tvg-logo="https://guidatv.sky.it/logo/231skycinemaromance_Light_Fit.png?checksum=29a51632-5782-41fc-9ece-7019fe0112e5?tr=n-logo_80" group-title="Sky Sports International",Sky Cinema Romance Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/864.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Select UK [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Select.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4020.png" group-title="Sky Sports International",Sky Cinema Select UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/672.m3u8
 
 #EXTINF:-1 group-title="Sky Sports International",Sky Cinema Thriller UK [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/679.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Cinema Uno +24 Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Cinema.Uno.+24.it" tvg-logo="https://guidatv.sky.it/logo/224skycinemauno24_Light_Fit.png?checksum=f37575e8-343d-4e8a-b76d-5b65e442cec9?tr=n-logo_80" group-title="Sky Sports International",Sky Cinema Uno +24 Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/863.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Sport 251 IT [tvnow]
+#EXTINF:-1 tvg-id="Sky.Sport..251.it" tvg-logo="https://guidatv.sky.it/logo/917skysport_Light_Fit.png?checksum=4f061bab-25db-4c9b-8220-e560abc222b5?tr=n-logo_80" group-title="Sky Sports International",Sky Sport 251 IT [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/166.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Sport 252 IT [tvnow]
+#EXTINF:-1 tvg-id="Sky.Sport..252.it" tvg-logo="https://guidatv.sky.it/logo/951skysport_Light_Fit.png?tr=n-logo_80" group-title="Sky Sports International",Sky Sport 252 IT [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/165.m3u8
 
 #EXTINF:-1 group-title="Sky Sports International",Sky Sport Austria 1 HD [tvnow]
@@ -1728,10 +1728,10 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/559.m3u8
 #EXTINF:-1 group-title="Sky Sports International",Sky Sport Basket Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/875.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Sport Bundesliga 3 [tvnow]
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.3.de" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG003FD0CB.png?w=360&h=270" group-title="Sky Sports International",Sky Sport Bundesliga 3 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/947.m3u8
 
-#EXTINF:-1 group-title="Sky Sports International",Sky Sport UNO Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Sport.Uno.it" tvg-logo="https://guidatv.sky.it/logo/23skysportuno_Light_Fit.png?checksum=fc0371cf-624c-4def-ba61-947712639f2e?tr=n-logo_80" group-title="Sky Sports International",Sky Sport UNO Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/461.m3u8
 
 #EXTINF:-1 tvg-id="CANAL+.EXTRA.1.HD.pl" group-title="Canal+",Canal+ Extra [matchora]
@@ -1761,40 +1761,40 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/463.m3u8
 #EXTINF:-1 tvg-id="Canal+.Sport.360.ch" group-title="Canal+",Canal+ Sport 360 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/464.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Extra 1 Poland [tvnow]
+#EXTINF:-1 tvg-id="CANAL+.EXTRA.1.HD.pl" group-title="Canal+",Canal+ Extra 1 Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/983.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Extra 2 Poland [tvnow]
+#EXTINF:-1 tvg-id="CANAL+.EXTRA.2.HD.pl" group-title="Canal+",Canal+ Extra 2 Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/984.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Extra 3 Poland [tvnow]
+#EXTINF:-1 tvg-id="CANAL+.EXTRA.3.HD.pl" group-title="Canal+",Canal+ Extra 3 Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/985.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Family Poland [tvnow]
+#EXTINF:-1 tvg-id="CANAL+.Family.HD.pl" group-title="Canal+",Canal+ Family Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/567.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ France [tvnow]
+#EXTINF:-1 tvg-id="CANAL+.UHD.fr" group-title="Canal+",Canal+ France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/121.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Live 3 France [tvnow]
+#EXTINF:-1 tvg-id="CANAL+LIVE.3.fr" group-title="Canal+",Canal+ Live 3 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/172.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Live 4 France [tvnow]
+#EXTINF:-1 tvg-id="CANAL+LIVE.4.fr" group-title="Canal+",Canal+ Live 4 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/170.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Premium Poland [tvnow]
+#EXTINF:-1 tvg-id="CANAL+.PREMIUM.HD.pl" group-title="Canal+",Canal+ Premium Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/566.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Seriale Poland [tvnow]
+#EXTINF:-1 tvg-id="CANAL+.Seriale.HD.pl" group-title="Canal+",Canal+ Seriale Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/570.m3u8
 
-#EXTINF:-1 group-title="Canal+",Canal+ Sport 360 HD FR [cdnlive]
+#EXTINF:-1 tvg-id="Canal+.Sport.360.fr" tvg-logo="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" group-title="Canal+",Canal+ Sport 360 HD FR [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Canal%2B%20Sport%20360%20HD%20FR
 
-#EXTINF:-1 group-title="Canal+",Canal+ Sport 5 FHD PL [cdnlive]
+#EXTINF:-1 tvg-id="CANAL+.Sport.5.HD.pl" group-title="Canal+",Canal+ Sport 5 FHD PL [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Canal%2B%20Sport%205%20FHD%20PL
 
-#EXTINF:-1 group-title="Canal+",Canal+ Sport FHD PL [cdnlive]
+#EXTINF:-1 tvg-id="CANAL+.Sport.HD.pl" group-title="Canal+",Canal+ Sport FHD PL [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Canal%2B%20Sport%20FHD%20PL
 
 #EXTINF:-1 group-title="DAZN",DAZN (UK) [matchora]
@@ -1827,31 +1827,31 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/918.m3u8
 #EXTINF:-1 group-title="DAZN",DAZN 1 Bar DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/426.m3u8
 
-#EXTINF:-1 group-title="DAZN",DAZN 1 FHD DE [cdnlive]
+#EXTINF:-1 tvg-id="DAZN.1.de" tvg-logo="https://sender.epglogos.de/svg/12188.svg" group-title="DAZN",DAZN 1 FHD DE [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=DAZN%201%20FHD%20DE
 
-#EXTINF:-1 group-title="DAZN",DAZN 1 FHD DE [tvnow]
+#EXTINF:-1 tvg-id="DAZN.1.de" tvg-logo="https://sender.epglogos.de/svg/12188.svg" group-title="DAZN",DAZN 1 FHD DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/426.m3u8
 
-#EXTINF:-1 group-title="DAZN",DAZN 1 FHD PT [cdnlive]
+#EXTINF:-1 tvg-id="DAZN.1.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2Fcanalnos1.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="DAZN",DAZN 1 FHD PT [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=DAZN%201%20FHD%20PT
 
 #EXTINF:-1 group-title="DAZN",DAZN 2 Bar DE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/427.m3u8
 
-#EXTINF:-1 group-title="DAZN",DAZN 2 FHD PT [cdnlive]
+#EXTINF:-1 tvg-id="DAZN.2.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2Fcanalnos2.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="DAZN",DAZN 2 FHD PT [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=DAZN%202%20FHD%20PT
 
-#EXTINF:-1 group-title="DAZN",DAZN 2 Spain [tvnow]
+#EXTINF:-1 tvg-id="DAZN.2.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1162-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1162-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1162-square.jpg" alt="DAZN 2" group-title="DAZN",DAZN 2 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/446.m3u8
 
-#EXTINF:-1 group-title="DAZN",DAZN 3 Spain [tvnow]
+#EXTINF:-1 tvg-id="DAZN.3.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1168-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1168-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1168-square.jpg" alt="DAZN 3" group-title="DAZN",DAZN 3 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/447.m3u8
 
-#EXTINF:-1 group-title="DAZN",DAZN 4 FHD PT [cdnlive]
+#EXTINF:-1 tvg-id="DAZN.4.pt" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FDESP4HD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="DAZN",DAZN 4 FHD PT [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=DAZN%204%20FHD%20PT
 
-#EXTINF:-1 group-title="DAZN",DAZN 4 Spain [tvnow]
+#EXTINF:-1 tvg-id="DAZN.4.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1169-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1169-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1169-square.jpg" alt="DAZN 4" group-title="DAZN",DAZN 4 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/448.m3u8
 
 #EXTINF:-1 group-title="DAZN",DAZN Belgium [tvnow]
@@ -1860,7 +1860,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/59.m3u8
 #EXTINF:-1 group-title="DAZN",DAZN Italia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/55.m3u8
 
-#EXTINF:-1 group-title="DAZN",DAZN LaLiga [tvnow]
+#EXTINF:-1 tvg-id="DAZN.LaLiga.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1274-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1274-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1274-square.jpg" alt="DAZN LaLiga" group-title="DAZN",DAZN LaLiga [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/538.m3u8
 
 #EXTINF:-1 tvg-id="Digi.Sport.1.ro" group-title="Digi Sport & Prima Sport",Digi Sport 1 [matchora]
@@ -1887,13 +1887,13 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/584.m3u8
 #EXTINF:-1 tvg-id="Prima.Sport.4.ro" group-title="Digi Sport & Prima Sport",Prima Sport 4 Romania [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/586.m3u8
 
-#EXTINF:-1 group-title="Digi Sport & Prima Sport",Digi Sport 1 Romania [tvnow]
+#EXTINF:-1 tvg-id="Digi.Sport.1.HD.ro" tvg-logo="https://static.cinemagia.ro/img/tv_station/digi-sport-1-hd.jpg" group-title="Digi Sport & Prima Sport",Digi Sport 1 Romania [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/400.m3u8
 
-#EXTINF:-1 group-title="Digi Sport & Prima Sport",Digi Sport 4 Romania [tvnow]
+#EXTINF:-1 tvg-id="Digi.Sport.4.HD.ro" tvg-logo="https://static.cinemagia.ro/img/tv_station/digi-sport-4-hd.jpg" group-title="Digi Sport & Prima Sport",Digi Sport 4 Romania [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/403.m3u8
 
-#EXTINF:-1 group-title="German Sports",Magenta Sport 3 [matchora]
+#EXTINF:-1 tvg-id="Magenta.Sport.3.gr" group-title="German Sports",Magenta Sport 3 [matchora]
 https://daddylive-resolver-d2so.onrender.com/live/2146022.m3u8
 
 #EXTINF:-1 group-title="German Sports",DYN DE [tvnow]
@@ -1986,7 +1986,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/554.m3u8
 #EXTINF:-1 tvg-id="SkySp.Racing.HD.uk" group-title="Sky Sports UK",Sky Sports Racing UK [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Sky%20Sports%20Racing%20FHD%20UK
 
-#EXTINF:-1 group-title="Sky Sports UK",Sky Sports Golf Italy [tvnow]
+#EXTINF:-1 tvg-id="Sky.Sport.Golf.it" tvg-logo="https://guidatv.sky.it/logo/768skysportgolf_Light_Fit.png?checksum=ff599287-1197-42d6-928c-9ea48a970118?tr=n-logo_80" group-title="Sky Sports UK",Sky Sports Golf Italy [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/574.m3u8
 
 #EXTINF:-1 group-title="Sky Sports UK",Sky Sports News UK [tvnow]
@@ -2064,10 +2064,10 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/1.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" group-title="Asian & Oceanian Sports",Willow Cricket [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/346.m3u8
 
-#EXTINF:-1 group-title="Asian & Oceanian Sports",Astro Cricket [tvnow]
+#EXTINF:-1 tvg-id="Astro.Cricket.my" group-title="Asian & Oceanian Sports",Astro Cricket [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/370.m3u8
 
-#EXTINF:-1 group-title="Asian & Oceanian Sports",Astro Cricket [cdnlive]
+#EXTINF:-1 tvg-id="Astro.Cricket.my" group-title="Asian & Oceanian Sports",Astro Cricket [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=ASTRO%20CRICKET%20HD
 
 #EXTINF:-1 group-title="Asian & Oceanian Sports",PTV Sports [tvnow]
@@ -2082,7 +2082,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/824.m3u8
 #EXTINF:-1 tvg-id="Ten.2.in" group-title="Asian & Oceanian Sports",SONY TEN 2 HD [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/886.m3u8
 
-#EXTINF:-1 group-title="Asian & Oceanian Sports",SONY TEN 1 [tvnow]
+#EXTINF:-1 tvg-id="Sony.Ten.1.HD.in" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/channel/d775ae813cdc8095ee6b82b227a986cd.png" group-title="Asian & Oceanian Sports",SONY TEN 1 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/885.m3u8
 
 #EXTINF:-1 group-title="Asian & Oceanian Sports",SONY TEN 3 [tvnow]
@@ -2100,13 +2100,13 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/4.m3u8
 #EXTINF:-1 tvg-id="Alkass_5_EN.bein" group-title="Middle East Sports",Alkass Five [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/3.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Oman TV Sport [tvnow]
+#EXTINF:-1 tvg-id="Oman.TV.Sport.HD.ae" tvg-logo="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-124.png" group-title="Middle East Sports",Oman TV Sport [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/5.m3u8
 
 #EXTINF:-1 group-title="Middle East Sports",Thmanyah [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/10.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Abu Dhabi Sports 1 [tvnow]
+#EXTINF:-1 tvg-id="en:.Abu.Dhabi.Sports.1.ae" tvg-logo="https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadsports1/active/05ec3a0dd0f04e36e25a7b6e4b8e90d8.png" group-title="Middle East Sports",Abu Dhabi Sports 1 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/600.m3u8
 
 #EXTINF:-1 group-title="Middle East Sports",ON Sport 1 Egypt [tvnow]
@@ -2118,22 +2118,22 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/609.m3u8
 #EXTINF:-1 group-title="Middle East Sports",Abu Dhabi Sports 2 Premium [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/610.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Abu Dhabi Sports 2 UAE [tvnow]
+#EXTINF:-1 tvg-id="en:.Abu.Dhabi.Sports.2.ae" tvg-logo="https://starzplay-img-prod-ssl.akamaized.net/prd-peg-data/default/images/logos/live/v2/admnadsports2/active/84f5309012f3e824633d9b9b35856dbb.png" group-title="Middle East Sports",Abu Dhabi Sports 2 UAE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/601.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Alkass Four [tvnow]
+#EXTINF:-1 tvg-id="Alkass.Four.ae" tvg-logo="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-611.png" group-title="Middle East Sports",Alkass Four [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/784.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Alkass One [tvnow]
+#EXTINF:-1 tvg-id="Alkass.One.HD.ae" tvg-logo="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-39901.png" group-title="Middle East Sports",Alkass One [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/781.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Alkass Three [tvnow]
+#EXTINF:-1 tvg-id="Alkass.Three.ae" tvg-logo="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images2/ecl-39921.png" group-title="Middle East Sports",Alkass Three [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/783.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Alkass Two [tvnow]
+#EXTINF:-1 tvg-id="Alkass.Two.HD.ae" tvg-logo="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-654.png" group-title="Middle East Sports",Alkass Two [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/782.m3u8
 
-#EXTINF:-1 group-title="Middle East Sports",Dubai Sports 1 UAE [tvnow]
+#EXTINF:-1 tvg-id="Dubai.Sports.1.ae" tvg-logo="https://dmi-vod-prod.akamaized.net/images/channels_transparent/Dsports_1_1280x720.png" group-title="Middle East Sports",Dubai Sports 1 UAE [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/604.m3u8
 
 #EXTINF:-1 group-title="Middle East Sports",SSC Sport 1 [tvnow]
@@ -2157,7 +2157,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/17.m3u8
 #EXTINF:-1 tvg-id="SRF.zwei.ch" group-title="Swiss Sports",SRF Zwei [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/439.m3u8
 
-#EXTINF:-1 group-title="Swiss Sports",Blue Sport 1 Live [tvnow]
+#EXTINF:-1 tvg-id="blue.Sport.1.Live.ch" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/89eac34f-edb1-4519-9ee9-2e11e5625cfb_W90.png" group-title="Swiss Sports",Blue Sport 1 Live [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/14.m3u8
 
 #EXTINF:-1 tvg-id="[VIAFOHD].V.Sport.Fotboll.HD.se" group-title="Scandinavian Sports",V Sport Football [tvnow]
@@ -2283,7 +2283,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/945.m3u8
 #EXTINF:-1 group-title="Arena Sport",Arena Sport 1 BiH [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/579.m3u8
 
-#EXTINF:-1 group-title="Arena Sport",Arena Sport 8 Serbia [tvnow]
+#EXTINF:-1 tvg-id="Arena.Sport.8.rs" group-title="Arena Sport",Arena Sport 8 Serbia [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/943.m3u8
 
 #EXTINF:-1 group-title="Movistar Plus+ & Spanish",M+ Baloncesto 3 Spain [tvnow]
@@ -2313,7 +2313,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/528.m3u8
 #EXTINF:-1 tvg-id="LaLiga.TV.Hypermotion.es" group-title="Movistar Plus+ & Spanish",LALIGA TV Hypermotion [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/539.m3u8
 
-#EXTINF:-1 group-title="Movistar Plus+ & Spanish",Movistar Deportes 3 Spain [tvnow]
+#EXTINF:-1 tvg-id="Movistar.Deportes.3.es" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1060/1060-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1060/1060-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1060/1060-square.jpg" alt="Movistar Deportes 3" group-title="Movistar Plus+ & Spanish",Movistar Deportes 3 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/526.m3u8
 
 #EXTINF:-1 group-title="Movistar Plus+ & Spanish",Movistar Deportes 4 Spain [tvnow]
@@ -2349,10 +2349,10 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/57.m3u8
 #EXTINF:-1 tvg-id="Eurosport.1.es" group-title="Eurosport",EuroSport 1 Spain [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/524.m3u8
 
-#EXTINF:-1 group-title="Eurosport",EuroSport 1 France [tvnow]
+#EXTINF:-1 tvg-id="Eurosport.1..fr" group-title="Eurosport",EuroSport 1 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/772.m3u8
 
-#EXTINF:-1 group-title="Eurosport",EuroSport 2 France [tvnow]
+#EXTINF:-1 tvg-id="Eurosport.2.fr" tvg-logo="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" group-title="Eurosport",EuroSport 2 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/773.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport.Italia.it" group-title="Eurosport",EuroSport 1 Italy [tvnow]
@@ -2367,13 +2367,13 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/903.m3u8
 #EXTINF:-1 tvg-id="Eurosport.2.HD.pt" group-title="Eurosport",EuroSport 2 PT [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/904.m3u8
 
-#EXTINF:-1 group-title="Eurosport",Eurosport 1 NL [tvnow]
+#EXTINF:-1 tvg-id="Eurosport.1.nl" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000020_019432/channelLogo?type=channel" group-title="Eurosport",Eurosport 1 NL [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/233.m3u8
 
-#EXTINF:-1 group-title="Eurosport",Eurosport 1 FHD PL [cdnlive]
+#EXTINF:-1 tvg-id="Eurosport.1.HD.pl" group-title="Eurosport",Eurosport 1 FHD PL [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Eurosport%201%20FHD%20PL
 
-#EXTINF:-1 group-title="Eurosport",Eurosport 2 NL [tvnow]
+#EXTINF:-1 tvg-id="Eurosport.2.nl" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000103_019581/channelLogo?type=channel" group-title="Eurosport",Eurosport 2 NL [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/234.m3u8
 
 #EXTINF:-1 tvg-id="Polsat.Sport.HD.pl" group-title="Eleven Sports & Polsat",Polsat Sport 1 Poland [tvnow]
@@ -2412,7 +2412,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/996.m3u8
 #EXTINF:-1 group-title="Eleven Sports & Polsat",Eleven Sports 3 Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/457.m3u8
 
-#EXTINF:-1 group-title="Eleven Sports & Polsat",Eleven Sports 4 Poland [tvnow]
+#EXTINF:-1 tvg-id="Eleven.Sports.4.HD.pl" group-title="Eleven Sports & Polsat",Eleven Sports 4 Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/999.m3u8
 
 #EXTINF:-1 group-title="Eleven Sports & Polsat",Eleven Sports 4 Portugal [tvnow]
@@ -2421,19 +2421,19 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/458.m3u8
 #EXTINF:-1 group-title="Eleven Sports & Polsat",Eleven Sports 5 Portugal [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/459.m3u8
 
-#EXTINF:-1 group-title="Eleven Sports & Polsat",Polsat Film Poland [tvnow]
+#EXTINF:-1 tvg-id="Polsat.Film.HD.pl" group-title="Eleven Sports & Polsat",Polsat Film Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/564.m3u8
 
-#EXTINF:-1 group-title="Eleven Sports & Polsat",Polsat News Poland [tvnow]
+#EXTINF:-1 tvg-id="Polsat.News.HD.pl" group-title="Eleven Sports & Polsat",Polsat News Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/443.m3u8
 
-#EXTINF:-1 group-title="Eleven Sports & Polsat",Polsat Poland [tvnow]
+#EXTINF:-1 tvg-id="Polsat.HD.pl" group-title="Eleven Sports & Polsat",Polsat Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/562.m3u8
 
-#EXTINF:-1 group-title="Eleven Sports & Polsat",Polsat Sport Fight HD Poland [tvnow]
+#EXTINF:-1 tvg-id="Polsat.Sport.Fight.HD.pl" group-title="Eleven Sports & Polsat",Polsat Sport Fight HD Poland [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/997.m3u8
 
-#EXTINF:-1 group-title="Eleven Sports & Polsat",Polsat Sport Premium 1 Super HD PL [tvnow]
+#EXTINF:-1 tvg-id="Polsat.Sport.Premium.1.pl" group-title="Eleven Sports & Polsat",Polsat Sport Premium 1 Super HD PL [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/991.m3u8
 
 #EXTINF:-1 tvg-id="SPORT.TV1.HD.pt" group-title="Sport TV & Portuguese",Sport TV1 Portugal [tvnow]
@@ -2475,7 +2475,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/85.m3u8
 #EXTINF:-1 tvg-id="Canal.ESPN.(Argentina).ar" group-title="Latin American Sports",ESPN SUR [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/149.m3u8
 
-#EXTINF:-1 group-title="Latin American Sports",Bandsports Brasil [tvnow]
+#EXTINF:-1 tvg-id="Band.Sports.br" group-title="Latin American Sports",Bandsports Brasil [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/275.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.Deportes.HD.us2" group-title="Latin American Sports",ESPN Deportes [tvnow]
@@ -2511,7 +2511,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/788.m3u8
 #EXTINF:-1 group-title="Latin American Sports",ESPN3 Argentina [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/798.m3u8
 
-#EXTINF:-1 group-title="Latin American Sports",NBC UNIVERSO [tvnow]
+#EXTINF:-1 tvg-id="UNIVERSO.HD.us2" tvg-logo="http://dtil.tmsimg.com/assets/s91588_ll_h15_ab.png?w=360&h=270" group-title="Latin American Sports",NBC UNIVERSO [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/845.m3u8
 
 #EXTINF:-1 group-title="Latin American Sports",Fox Sports 1 MX [tvnow]
@@ -2583,16 +2583,16 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/638.m3u8
 #EXTINF:-1 group-title="Greek Sports",ANT+ F1 Greece [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/774.m3u8
 
-#EXTINF:-1 group-title="Greek Sports",Cosmote Sport 5 HD GR [cdnlive]
+#EXTINF:-1 tvg-id="COSMOTE.Sport.5.HD.gr" tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/magenta_sport5_normal.png" group-title="Greek Sports",Cosmote Sport 5 HD GR [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Cosmote%20Sport%205%20HD%20GR
 
-#EXTINF:-1 group-title="Greek Sports",Nova Sports 1 Greece [tvnow]
+#EXTINF:-1 tvg-id="Novasports1.gr" tvg-logo="https://images-web.forthnet-be.cdn.united.cloud/8a397d12/2021/09/28/fd7c8e0e-53a7-44ed-a46c-efaa4bd07a8d_xl.png" group-title="Greek Sports",Nova Sports 1 Greece [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/631.m3u8
 
-#EXTINF:-1 group-title="Greek Sports",Nova Sports News Greece [tvnow]
+#EXTINF:-1 tvg-id="Novasports.News.HD.gr" tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/novanews-normal.png" group-title="Greek Sports",Nova Sports News Greece [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/639.m3u8
 
-#EXTINF:-1 group-title="Greek Sports",Nova Sports Premier League Greece [tvnow]
+#EXTINF:-1 tvg-id="Novasports.Premier.League.HD.gr" tvg-logo="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/novaplg-normal.png" group-title="Greek Sports",Nova Sports Premier League Greece [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/599.m3u8
 
 #EXTINF:-1 tvg-id="TSN.5.ca2" group-title="Canadian Sports",TSN5 CA [tvnow]
@@ -2631,16 +2631,16 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/839.m3u8
 #EXTINF:-1 tvg-id="Réseau.des.Sports.Info.ca2" group-title="Canadian Sports",RDS Info [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/841.m3u8
 
-#EXTINF:-1 group-title="Canadian Sports",RDS 2 CA [tvnow]
+#EXTINF:-1 tvg-id="RDS2.HD.ca2" tvg-logo="http://dtil.tmsimg.com/assets/s73275_ll_h9_aa.png?w=360&h=270" group-title="Canadian Sports",RDS 2 CA [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/840.m3u8
 
-#EXTINF:-1 group-title="Canadian Sports",Sportsnet 360 [tvnow]
+#EXTINF:-1 tvg-id="Sportsnet.360.HD.ca2" tvg-logo="http://dtil.tmsimg.com/assets/s49952_ll_h15_aa.png?w=360&h=270" group-title="Canadian Sports",Sportsnet 360 [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/409.m3u8
 
-#EXTINF:-1 group-title="Canadian Sports",Sportsnet World [tvnow]
+#EXTINF:-1 tvg-id="Sportsnet.World.HD.ca2" tvg-logo="http://dtil.tmsimg.com/assets/s68946_ll_h15_aa.png?w=360&h=270" group-title="Canadian Sports",Sportsnet World [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/410.m3u8
 
-#EXTINF:-1 group-title="French Sports",RMC Sport 2 France [tvnow]
+#EXTINF:-1 tvg-id="RMC.Sport.Live.2.fr" group-title="French Sports",RMC Sport 2 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/120.m3u8
 
 #EXTINF:-1 tvg-id="L'Equipe.ch" group-title="French Sports",L'Equipe France [tvnow]
@@ -2652,7 +2652,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/960.m3u8
 #EXTINF:-1 tvg-id="Sport.en.France.fr" group-title="French Sports",Sport en France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/965.m3u8
 
-#EXTINF:-1 group-title="French Sports",RMC Sport 1 France [tvnow]
+#EXTINF:-1 tvg-id="RMC.Sport.1.fr" group-title="French Sports",RMC Sport 1 France [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/119.m3u8
 
 #EXTINF:-1 tvg-id="5PLUS.HD.il" group-title="Israeli Sports",5Plus Israel [tvnow]
@@ -2685,7 +2685,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/148.m3u8
 #EXTINF:-1 group-title="Israeli Sports",ONE 1 HD Israel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/541.m3u8
 
-#EXTINF:-1 group-title="Israeli Sports",ONE 2 HD Israel [tvnow]
+#EXTINF:-1 tvg-id="ONE2.HD.il" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/e749e17645474869bff721b36d769b44/version/3" group-title="Israeli Sports",ONE 2 HD Israel [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/542.m3u8
 
 #EXTINF:-1 tvg-id="Ziggo.Sport.5.nl" group-title="Ziggo Sport & Dutch",Ziggo Sport 5 NL [tvnow]
@@ -2769,7 +2769,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/474.m3u8
 #EXTINF:-1 tvg-id="MAX.Sport.4.bg" group-title="Bulgarian Sports",MAX Sport 4 Bulgaria [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/475.m3u8
 
-#EXTINF:-1 group-title="Bulgarian Sports",bTV Action Bulgaria [tvnow]
+#EXTINF:-1 tvg-id="bTV.Action.bg" tvg-logo="https://tv.boxbg.net/img/logos/6.jpg" group-title="Bulgarian Sports",bTV Action Bulgaria [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/481.m3u8
 
 #EXTINF:-1 group-title="Bulgarian Sports",bTV Lady Bulgaria [tvnow]
@@ -2781,7 +2781,7 @@ https://daddylive-resolver-d2so.onrender.com/tvnow/482.m3u8
 #EXTINF:-1 group-title="Bulgarian Sports",Diema Family Bulgaria [tvnow]
 https://daddylive-resolver-d2so.onrender.com/tvnow/485.m3u8
 
-#EXTINF:-1 group-title="Bulgarian Sports",Diema Sport 3 FHD BG [cdnlive]
+#EXTINF:-1 tvg-id="Diema.Sport.3.bg" tvg-logo="https://tv.boxbg.net/img/logos/159.jpg" group-title="Bulgarian Sports",Diema Sport 3 FHD BG [cdnlive]
 https://daddylive-resolver-d2so.onrender.com/cdnlive?name=Diema%20Sport%203%20FHD%20BG
 
 #EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" group-title="Backup",TNT Sport 1 [tvnow]
